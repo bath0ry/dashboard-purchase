@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27 13:57",
+ "atualizado": "2026-11-30 13:57",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -2371,7 +2371,7 @@
    "comp": "Victor Augusto",
    "temGanho": true,
    "ganhoTexto": "USD 3.410",
-   "ganhoInformado": 0,
+   "ganhoInformado": 220,
    "ganhoPct": null,
    "temOff": true,
    "off": "30%",
@@ -2382,16 +2382,16 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26912917",
    "simTentado": "2026-11-17",
-   "nota": "27/11: ganho de US$ 3.410 todo usado para trocar os motores (500 W etiquetados como 1000 W) e pagar a comissão de US$ 360; custo final US$ 3.550, prejuízo de US$ 140 além do ganho",
+   "nota": "30/11: troca dos motores (500 W etiquetados como 1000 W) custa US$ 3.190, paga com o ganho; sem comissão ao fornecedor. Restam US$ 220 de ganho — confirmar",
    "fornecedores": [],
    "seg": "Autopeças / Motos",
    "tipo": "—",
    "ganhoFonte": "handover/projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
    "ganhoComentario": {
-    "texto": "Para alterar o motor será necessário pagar a diferença de um motor para o outro, totalizando USD 3410, que é exatamente o valor do ganho que esse projeto teria. [...] Com isso, o custo final será de USD 3550, deixando um prejuízo de USD 140.",
-    "link": "https://project.chinalinktrading.com/app/tasks/26742116",
-    "autor": "Vincenzo Calcopietro",
-    "data": "2026-11-27"
+    "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
+    "link": "https://project.chinalinktrading.com/app/tasks/26742066",
+    "autor": "Vincenzo Calcopietro / comercial",
+    "data": "2026-11-30"
    },
    "historicoGanho": [
     {
@@ -2428,23 +2428,30 @@
      "autor": "Vincenzo Calcopietro",
      "texto": "Motor da PI era 500 W etiquetado como 1000 W; a troca para 1000 W custa a diferença de US$ 3.410 (todo o ganho) + comissão de US$ 360 do sourcing externo; negociada a mão de obra, custo final US$ 3.550 (prejuízo de US$ 140). Comercial confirmou seguir com a troca",
      "link": "https://project.chinalinktrading.com/app/tasks/26742116"
+    },
+    {
+     "data": "2026-11-30",
+     "valor": 220,
+     "autor": "Vincenzo Calcopietro",
+     "texto": "Fornecedor cobra US$ 3.190 (motores novos + mão de obra) pela troca; comercial (30/11): seguir usando o valor do ganho e não pagar comissão ao fornecedor. Sobram US$ 220 do ganho de US$ 3.410",
+     "link": "https://project.chinalinktrading.com/app/tasks/26742066"
     }
    ],
    "ganhoInicial": 3410,
-   "ganho": 0,
-   "colchaoUSD": 3410,
+   "ganho": 220,
+   "colchaoUSD": 3190,
    "ganhoBruto": 3410,
    "fornCliente": false,
-   "status": "consumido",
+   "status": "ganho",
    "revisar": false,
    "naoPreco": [],
    "colchao": {
-    "valor": 3410,
-    "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W (cliente comprou 1000 W). A troca dos motores custa US$ 3.410 + US$ 360 de comissão do sourcing externo − desconto negociado na mão de obra = US$ 3.550; o ganho todo foi usado e ainda ficam US$ 140 de prejuízo",
+    "valor": 3190,
+    "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (novos + mão de obra) custa US$ 3.190, pagos com o ganho; a comissão de US$ 360 ao fornecedor foi cancelada (30/11)",
     "autor": "Vincenzo Calcopietro",
-    "data": "2026-11-27",
-    "texto": "Para alterar o motor será necessário pagar a diferença de um motor para o outro, totalizando USD 3410, que é exatamente o valor do ganho que esse projeto teria. [...] Com isso, o custo final será de USD 3550, deixando um prejuízo de USD 140.",
-    "link": "https://project.chinalinktrading.com/app/tasks/26742116"
+    "data": "2026-11-30",
+    "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
+    "link": "https://project.chinalinktrading.com/app/tasks/26742066"
    }
   },
   {
