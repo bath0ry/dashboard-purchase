@@ -1,6 +1,8 @@
 {
  "26475342": {
+  "temGanho": false,
   "ganhoUSD": 0,
+  "fonte": "comentário de Handover do projeto de importação (Erika) em 2026-07-20",
   "autor": "Handover do projeto de importação (Erika)",
   "data": "2026-07-20",
   "texto": "Ganho no pedido: $ 0.0",
@@ -28,12 +30,12 @@
     "link": "https://project.chinalinktrading.com/app/tasks/26436481"
    }
   ],
-  "nota": "Formulário marcava ganho sem valor; o handover do projeto de importação (20/07) registra 'Ganho no pedido: $ 0.0' — tratado como sem ganho",
-  "temGanho": false
+  "nota": "Formulário marcava ganho sem valor; o handover do projeto de importação (20/07) registra 'Ganho no pedido: $ 0.0' — tratado como sem ganho"
  },
  "26508924": {
-  "ganhoInicialUSD": 956.43,
   "ganhoUSD": 0,
+  "ganhoInicialUSD": 956.43,
+  "fonte": "comentário de Nívia em 2026-11-04",
   "autor": "Nívia",
   "data": "2026-11-04",
   "texto": "Segue em anexo simulação atualizada SEM GANHO!",
@@ -85,8 +87,9 @@
   "nota": "Ganho de produto calculado pelos arquivos"
  },
  "26569847": {
-  "ganhoInicialUSD": 680,
   "ganhoUSD": 0,
+  "ganhoInicialUSD": 680,
+  "fonte": "comentário de Sabrina Rocha em 2026-09-21",
   "autor": "Sabrina Rocha",
   "data": "2026-09-21",
   "texto": "Vamos seguir sem ganho mesmo, pois o fornecedor mudou o valor por conta do incoterm.",
@@ -118,8 +121,9 @@
   "nota": ""
  },
  "26611823": {
-  "ganhoInicialUSD": 655.42,
   "ganhoUSD": 635.6,
+  "ganhoInicialUSD": 655.42,
+  "fonte": "comentário de Erika Matos em 2026-10-22",
   "autor": "Erika Matos",
   "data": "2026-10-22",
   "texto": "Bom dia ganho de 635,6USD",
@@ -148,11 +152,12 @@
    "texto": "Bom dia ganho de 635,6USD",
    "link": "https://project.chinalinktrading.com/app/tasks/26283114"
   },
-  "nota": ""
+  "nota": "só PI do fornecedor em PDF nos comentários"
  },
  "26657425": {
-  "ganhoInicialUSD": 155.6,
   "ganhoUSD": 161,
+  "ganhoInicialUSD": 155.6,
+  "fonte": "comentário de Erika Matos em 2026-11-18",
   "autor": "Erika Matos",
   "data": "2026-11-18",
   "texto": "Bom dia, retiraremos do ganho 50USD (personalização da Minolta). Alinhamos com o Antonio Rosa. Ganho ficou 161 USD",
@@ -192,6 +197,7 @@
  },
  "26741932": {
   "ganhoUSD": 135,
+  "fonte": "comentário de Jonathan Corrêa em 2026-09-10",
   "autor": "Jonathan Corrêa",
   "data": "2026-09-10",
   "texto": "Foi 1% de ganho 135 dolares",
@@ -210,8 +216,9 @@
   ]
  },
  "26765213": {
-  "ganhoInicialUSD": 300,
   "ganhoUSD": 0,
+  "ganhoInicialUSD": 300,
+  "fonte": "comentário de Juan / Sabrina Rocha em 2026-10-14",
   "autor": "Juan / Sabrina Rocha",
   "data": "2026-10-14",
   "texto": "Tem ganho no pedido mesmo? … Não tem ganho no pedido!!",
@@ -243,11 +250,11 @@
   "nota": "Budget de US$ 300 da gift box consumido"
  },
  "26798671": {
-  "ganhoUSD": 13110,
-  "fonte": "formulário + handover do projeto de importação (Importação - P1 - PHISIOFIT)",
-  "autor": "Sabrina / Erika (handover importação)",
-  "data": "2026-09-28",
-  "texto": "Ganho de 13.110USD",
+  "ganhoUSD": 12310,
+  "fonte": "handover do projeto de importação (Importação - P1 - PHISIOFIT)",
+  "autor": "Sabrina Rocha",
+  "data": "2026-12-01",
+  "texto": "Segue atualização. Ganho de 12.310,00.",
   "link": "https://project.chinalinktrading.com/app/tasks/26595315",
   "historico": [
    {
@@ -263,12 +270,34 @@
     "autor": "Importação - P1 - PHISIOFIT (câmbio)",
     "texto": "Antonio Rosa liberou um desconto ao cliente, retirando parte do nosso ganho (valor não informado)",
     "link": "https://project.chinalinktrading.com/app/tasks/26595249"
+   },
+   {
+    "data": "2026-11-30",
+    "valor": 12310,
+    "autor": "Antonio Rosa",
+    "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+   },
+   {
+    "data": "2026-12-01",
+    "valor": 12310,
+    "autor": "Sabrina Rocha",
+    "texto": "Segue atualização. Ganho de 12.310,00.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
    }
   ],
-  "nota": "19/11: parte do ganho foi cedida como desconto ao cliente (Antonio Rosa), valor não informado na task — confirmar quanto foi abatido"
+  "nota": "30/11: Antonio Rosa repassou US$ 800 do ganho ao cliente (simulação atualizada); 01/12 Sabrina Rocha confirmou ganho de US$ 12.310",
+  "ganhoInicialUSD": 13110,
+  "colchao": {
+   "valor": 800,
+   "motivo": "Desconto cedido ao cliente pelo comercial (Antonio Rosa): US$ 800 do ganho repassados na simulação atualizada",
+   "autor": "Antonio Rosa",
+   "data": "2026-11-30",
+   "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
+   "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+  }
  },
  "26867314": {
-  "temGanho": true,
   "ganhoUSD": 1867,
   "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
   "autor": "Alan Castellano",
@@ -294,8 +323,9 @@
   "nota": "Ganho achado só na SOURCING TASK (Purchase/Projeto Fechado); o formulário de handover diz 'sem ganho'. Conferir o valor: a PI da Holly é de US$ 2.592,80"
  },
  "26912918": {
-  "ganhoInicialUSD": 3410,
   "ganhoUSD": 220,
+  "ganhoInicialUSD": 3410,
+  "fonte": "handover/projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
   "autor": "Vincenzo Calcopietro / comercial",
   "data": "2026-11-30",
   "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
@@ -344,8 +374,6 @@
     "link": "https://project.chinalinktrading.com/app/tasks/26742066"
    }
   ],
-  "nota": "30/11: troca dos motores (500 W etiquetados como 1000 W) custa US$ 3.190, paga com o ganho; sem comissão ao fornecedor. Restam US$ 220 de ganho — confirmar",
-  "fonte": "handover/projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
   "colchao": {
    "valor": 3190,
    "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (novos + mão de obra) custa US$ 3.190, pagos com o ganho; a comissão de US$ 360 ao fornecedor foi cancelada (30/11)",
@@ -353,11 +381,13 @@
    "data": "2026-11-30",
    "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
    "link": "https://project.chinalinktrading.com/app/tasks/26742066"
-  }
+  },
+  "nota": "30/11: troca dos motores (500 W etiquetados como 1000 W) custa US$ 3.190, paga com o ganho; sem comissão ao fornecedor. Restam US$ 220 de ganho — confirmar"
  },
  "26931890": {
-  "ganhoInicialUSD": 300,
   "ganhoUSD": 0,
+  "ganhoInicialUSD": 300,
+  "fonte": "comentário de Erika Matos em 2026-11-06",
   "autor": "Erika Matos",
   "data": "2026-11-06",
   "texto": "Projeto seguirá sem ganho e de acordo com a PI abaixo.",
@@ -400,8 +430,9 @@
   "nota": "Ganho calculado pelos arquivos (formulário sem valor)"
  },
  "26987151": {
-  "ganhoInicialUSD": 40,
   "ganhoUSD": 200,
+  "ganhoInicialUSD": 40,
+  "fonte": "comentário de Paulo Cesar em 2026-11-19",
   "autor": "Paulo Cesar",
   "data": "2026-11-19",
   "texto": "Segue PI. Ganho: 200USD",
@@ -425,8 +456,8 @@
   "nota": "Ganho subiu de US$ 40 para US$ 200 com a PI atualizada de 19/11 (SOURCING TASK › Purchase/Projeto Fechado). PI de 17 MB não foi baixada para conferência item a item"
  },
  "26994694": {
-  "ganhoInicialUSD": 100,
   "ganhoUSD": 0,
+  "ganhoInicialUSD": 100,
   "fonte": "PI do fornecedor × simulação (arquivos da task)",
   "autor": "Paulo Cesar",
   "data": "2026-11-16",
