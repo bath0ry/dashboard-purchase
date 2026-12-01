@@ -251,7 +251,7 @@ const $=id=>document.getElementById(id);
 let projetos=[], tabFilter="all", periodo=null; const abertos=new Set();
 // abas de mês: do mês inicial até o mês vigente (o mês novo ganha aba sozinho na virada)
 const addMes=(m,k)=>{const d=new Date(+m.slice(0,4),+m.slice(5,7)-1+k,1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");};
-const vigente=()=>DATA.atualizado.slice(0,7);
+const vigente=()=>{const h=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit"}).format(new Date()).slice(0,7),a=DATA.atualizado.slice(0,7);return h>a?h:a;}; // mês vigente = mês de hoje (Brasília), mesmo antes da 1ª atualização do mês
 function mesesAbas(){const out=[];for(let m=DATA.desde.slice(0,7);m<=vigente();m=addMes(m,1))out.push(m);return out;}
 
 function prep(){
