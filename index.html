@@ -101,6 +101,22 @@
   .mtab.active{background:var(--brand-blue);color:#fff;border-color:var(--brand-blue)}
   .mtab small{font-weight:500;opacity:.85}
   .mtab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .mfilter{position:relative}
+  .mbtn{font-family:var(--body);background:var(--band-2);color:#fff;border:1px solid var(--band-line);border-radius:8px;padding:8px 10px;font-size:13px;cursor:pointer;white-space:nowrap;max-width:280px;overflow:hidden;text-overflow:ellipsis}
+  .mbtn .mlab{color:var(--band-sub);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-right:4px;font-weight:600}
+  .mbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .mpanel{position:absolute;z-index:30;top:calc(100% + 6px);left:0;width:260px;max-width:calc(100vw - 32px);background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:10px}
+  .msearch{width:100%;font-family:var(--body);font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text);margin-bottom:8px}
+  .mlist{max-height:280px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:4px 0}
+  .mlist label{display:flex;align-items:center;gap:8px;padding:4px 10px;font-size:13px;cursor:pointer}
+  .mlist label:hover{background:var(--soft)}
+  .mlist .myear{font-weight:700;color:var(--ink)} .mlist .mitem{padding-left:30px}
+  .mlist small{color:var(--muted)}
+  .mfoot{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px}
+  .mfoot span{display:flex;gap:6px}
+  .mfoot button{font-family:var(--body);font-size:12px;font-weight:600;border-radius:6px;padding:6px 10px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text)}
+  .mfoot .mok{background:var(--brand-blue);color:#fff;border-color:var(--brand-blue)} .mfoot .mok:disabled{opacity:.45;cursor:not-allowed}
+  .mfoot .mlink{border:none;background:none;color:var(--ink);text-decoration:underline;padding:6px 0}
   .tab{font-family:var(--body);border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:12px;font-weight:600;color:var(--text)}
   .tab.active{background:var(--brand-blue);color:#fff;border-color:var(--brand-blue)}
   .note{font-size:12px;color:var(--muted);line-height:1.7}
@@ -123,6 +139,7 @@
     <div class="filters">
       <a class="navlink" href="quadro.html">Projetos em andamento →</a>
      
+      <div class="mfilter"><button type="button" class="mbtn" id="mbtn" aria-haspopup="true" aria-expanded="false"></button><div class="mpanel" id="mpanel" hidden></div></div>
       <select id="fComprador" aria-label="Comprador"></select>
       <select id="fComercial" aria-label="Comercial"></select>
       <select id="fSegmento" aria-label="Segmento"></select>
@@ -131,7 +148,6 @@
 </header>
 
 <main class="gutter">
-  <div class="mtabs" id="mtabs" role="tablist" aria-label="Mês"></div>
   <h2 class="sec">1 · Resultado financeiro <span id="escopo"></span></h2>
   <div class="grid kpis" id="kpis"></div>
 
@@ -204,14 +220,14 @@
     <b>Saving %</b> = ganho negociado ÷ Σ valor da mercadoria em USD fechado com o cliente, só nos projetos cuja simulação já foi lida (a cobertura aparece no card). O valor é a soma da coluna "VALOR MERCADORIA (DÓLAR)" da simulação, na aba do cenário fechado (Direto → Convencional, Conta e Ordem, Compra e Venda), em qualquer incoterm (FOB, EXW…). A rotina diária lê as simulações aos poucos.<br>
     <b>Ganho nas conversas</b>: além dos formulários, lemos o histórico das tasks (handover, Purchase - Ganho, sourcing task e projeto de importação do cliente). O último valor dito na conversa prevalece.<br>
     <b>Ganho abatido</b> = parte do ganho negociado que, depois do handover, foi usada para cobrir problemas do projeto (mudança de preço do fornecedor, erro de cotação, custo não previsto, comissão etc.).<br>
-    <b>Abas de mês</b>: uma aba por mês, do início (jul/26) até o mês vigente. Na virada do mês a aba nova aparece sozinha e o painel abre nela.<br>
-    <b>Meta mensal</b> = média do <b>ganho negociado (bruto)</b> dos <b>3 meses anteriores</b> ao mês da aba (na aba "Todos os meses", vale o mês vigente), com os mesmos filtros de comprador, comercial e segmento. O bruto conta o que foi negociado, mesmo que parte tenha sido abatida depois. O mesmo vale para o ganho médio por projeto. No gráfico, o traço tracejado sobre cada barra é a meta daquele mês. A meta da taxa de ganho continua 60%.<br>
+    <b>Filtro de mês</b>: lista suspensa com caixas de seleção, como o filtro do Excel. Marque um ou vários meses (ou "Selecionar tudo") e clique em OK; dá para pesquisar o mês e marcar o ano inteiro. Na virada do mês o mês novo entra na lista sozinho e o painel abre nele.<br>
+    <b>Meta mensal</b> = média do <b>ganho negociado (bruto)</b> dos <b>3 meses anteriores</b> ao mês da aba (com vários meses marcados, vale o mais recente da seleção), com os mesmos filtros de comprador, comercial e segmento. O bruto conta o que foi negociado, mesmo que parte tenha sido abatida depois. O mesmo vale para o ganho médio por projeto. No gráfico, o traço tracejado sobre cada barra é a meta daquele mês. A meta da taxa de ganho continua 60%.<br>
     <b>Saving líquido</b> = ganho negociado − ganho abatido depois do fechamento. Aparece ao lado, só como informação: não entra na meta.<br>
     <b>Comprador</b>: a partir de 17/11/2026 todos os projetos fechados ficam com Paulo Cesar Gomes. Antes disso, vale o "Sourcing responsável" do formulário (com exceções corrigidas, como o Piemonte). O nome do formulário continua nos detalhes do projeto.<br>
     <b>Ganho sem valor no formulário</b>: buscamos o valor nos detalhes da task, nos comentários e nos arquivos. Quando ninguém escreveu o valor, comparamos a simulação/PI CLT enviada ao cliente com a PI do fornecedor; a conta aparece nos detalhes do projeto ("Conta nos arquivos").<br>
     <b>Taxa de ganho</b> = projetos com ganho negociado ÷ projetos fechados. <b>Ganho médio por projeto</b> = ganho negociado ÷ projetos com ganho negociado (só os que de fato tiveram ganho).<br>
     <b>Prazo da PI</b>: a solicitação é o comentário com a simulação final fechada (planilha xlsx) na SOURCING TASK › coluna Purchase/Projeto Fechado. A entrega é o primeiro comentário seguinte de outra pessoa com a PI do fornecedor (arquivo ou link). O <b>prazo</b> é a data de entrega da sourcing task (ajustada pelo comprador para no máximo 2 dias úteis); quando a task não tem data, vale solicitação + 2 dias úteis. Os dias contados são úteis (sem sábado, domingo e feriados nacionais), e o dia da solicitação não entra. Se o comercial manda uma simulação nova antes da PI, o prazo recomeça.<br>
-    <b>Tempo do comercial</b>: começa quando a PI é enviada (se a PI foi reenviada, conta da última) e termina quando o comercial cria a task do Sales Support do cliente na lista <b>Handover - Delivery</b> (a verdadeira, com link da PI/invoice, link da simulação e dados do projeto). A task do <b>Handover - Contrato</b> é criada automaticamente pelo formulário do contrato (só nome, CNPJ e valor) e não conta. Se o cliente já tinha Handover - Delivery aberto depois da sourcing task, o projeto já está com o comercial e não entra em "aguardando comercial". A aba de mês e o filtro de comprador valem pelo mês da solicitação.<br>
+    <b>Tempo do comercial</b>: começa quando a PI é enviada (se a PI foi reenviada, conta da última) e termina quando o comercial cria a task do Sales Support do cliente na lista <b>Handover - Delivery</b> (a verdadeira, com link da PI/invoice, link da simulação e dados do projeto). A task do <b>Handover - Contrato</b> é criada automaticamente pelo formulário do contrato (só nome, CNPJ e valor) e não conta. Se o cliente já tinha Handover - Delivery aberto depois da sourcing task, o projeto já está com o comercial e não entra em "aguardando comercial". O filtro de mês e o de comprador valem pelo mês da solicitação.<br>
     <b>＋ Outras negociações</b> = o que o comprador conseguiu para o cliente além do preço (termo de pagamento, peças de reposição ou amostras grátis, frete/incoterm, prazo de produção, embalagem/personalização, garantia etc.). Aparece em verde abaixo do nome do cliente e nos detalhes do projeto; não entra no valor do saving.<br>
     <b>⚠ Ganho sem valor</b> = formulário marcado "Tem ganho? Sim" sem valor em USD. Corrigir o formulário ou comentar o valor.
   </div>
@@ -243,8 +259,7 @@ function prep(){
   $("upd").textContent="Atualizado em "+DATA.atualizado;
   $("foot").textContent="Fonte: "+DATA.fonte+" · desde "+dataLbl(DATA.desde)+" · "+projetos.length+" projetos";
   const fill=(el,label,vals,fmt=x=>x)=>{const cur=el.value;el.innerHTML=`<option value="all">${label}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(fmt(v))}</option>`).join("");if([...el.options].some(o=>o.value===cur))el.value=cur;};
-  const ms=mesesAbas(); if(periodo===null||(periodo!=="all"&&!ms.includes(periodo))) periodo=vigente();
-  $("mtabs").innerHTML=ms.map(m=>`<button class="mtab${m===periodo?" active":""}" role="tab" aria-selected="${m===periodo}" data-m="${m}">${mesLbl(m)}${m===vigente()?" <small>· vigente</small>":""}</button>`).join("")+`<button class="mtab${periodo==="all"?" active":""}" role="tab" aria-selected="${periodo==="all"}" data-m="all">Todos os meses</button>`;
+  const ms=mesesAbas(); if(periodo===null) periodo=new Set([vigente()]); periodo=new Set([...periodo].filter(m=>ms.includes(m))); if(!periodo.size) periodo.add(vigente()); renderMBtn();
   fill($("fComprador"),"Todos os compradores",uniq(projetos.map(p=>p.comp)));
   fill($("fComercial"),"Todos os comerciais",uniq(projetos.map(p=>p.comercial).filter(Boolean)));
   fill($("fSegmento"),"Todos os segmentos",uniq(projetos.map(p=>p.seg)));
@@ -259,7 +274,7 @@ function metaMes(m,base){
   const comV=st.reduce((a,x)=>a+x.comBruto.length,0), sv=st.reduce((a,x)=>a+x.bruto,0);
   return {meses:ant,saving:sv/ant.length,medio:comV?sv/comV:0,lbl:ant.length>1?`${MES[ant[0].slice(5)]}–${MES[ant.at(-1).slice(5)]}`:MES[ant[0].slice(5)]};
 }
-const filtrados=()=>projetos.filter(p=>(periodo==="all"||p.mes===periodo)&&(sel("fComprador")==="all"||p.comp===sel("fComprador"))&&(sel("fComercial")==="all"||p.comercial===sel("fComercial"))&&(sel("fSegmento")==="all"||p.seg===sel("fSegmento")));
+const filtrados=()=>projetos.filter(p=>periodo.has(p.mes)&&(sel("fComprador")==="all"||p.comp===sel("fComprador"))&&(sel("fComercial")==="all"||p.comercial===sel("fComercial"))&&(sel("fSegmento")==="all"||p.seg===sel("fSegmento")));
 
 function stats(list){
   const elig=list, com=elig.filter(p=>p.temGanho), comValor=list.filter(p=>p.status==="ganho");
@@ -288,7 +303,7 @@ function chartMes(list){
     g+=`<line x1="${x}" x2="${x+w}" y1="${y(Math.min(top,mt.saving))}" y2="${y(Math.min(top,mt.saving))}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 3"><title>Meta ${mesLbl(r.m)}: ${usd(mt.saving)} (média ${mt.lbl})</title></line>`;}});
   g+=`<line x1="${W-R-215}" x2="${W-R-195}" y1="${T-10}" y2="${T-10}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 3"/><text x="${W-R-191}" y="${T-6}">meta de ganho (média 3 meses)</text>`;
   rows.forEach((r,i)=>{const x=L+i*bw+bw*.2,w=bw*.6;
-    g+=`<rect x="${x}" y="${y(r.sv)}" width="${w}" height="${T+ih-y(r.sv)}" rx="3" fill="var(--bar)" opacity="${periodo==="all"||periodo===r.m?1:.35}"><title>${mesLbl(r.m)}: ${usd(r.sv)} negociado (${usd(r.liq)} líquido) · ${r.c} de ${r.n} com ganho</title></rect>`;
+    g+=`<rect x="${x}" y="${y(r.sv)}" width="${w}" height="${T+ih-y(r.sv)}" rx="3" fill="var(--bar)" opacity="${periodo.has(r.m)?1:.35}"><title>${mesLbl(r.m)}: ${usd(r.sv)} negociado (${usd(r.liq)} líquido) · ${r.c} de ${r.n} com ganho</title></rect>`;
     if(r.sv) g+=`<text class="lbl" x="${x+w/2}" y="${y(r.sv)-5}" text-anchor="middle">${kfmt(r.sv)}</text>`;
     g+=`<text x="${x+w/2}" y="${H-B+16}" text-anchor="middle">${MES[r.m.slice(5)]}</text><text x="${x+w/2}" y="${H-B+30}" text-anchor="middle">${r.c}/${r.n}</text>`;});
   g+=`<polyline points="${rows.map((r,i)=>`${L+i*bw+bw/2},${yp(r.tx)}`).join(" ")}" fill="none" stroke="var(--accent)" stroke-width="2"/>`+rows.map((r,i)=>`<circle cx="${L+i*bw+bw/2}" cy="${yp(r.tx)}" r="3.5" fill="var(--accent)"><title>${pct(r.tx,0)}</title></circle>`).join("");
@@ -301,7 +316,7 @@ function render(){
   const meses=uniq(d.map(p=>p.mes)); const ult=meses.slice(-2).map(m=>stats(d.filter(p=>p.mes===m)).medio);
   const tend=ult.length===2?(ult[1]>=ult[0]?`<span class="up">▲ ${usd(ult[1])} em ${mesLbl(meses.at(-1))}</span>`:`<span class="down">▼ ${usd(ult[1])} em ${mesLbl(meses.at(-1))}</span>`):"&nbsp;";
   const pctOk=s.savingPct!=null&&s.cobertura>=50;
-  const base=semPeriodo(), mRef=periodo!=="all"?periodo:vigente();
+  const base=semPeriodo(), mRef=[...periodo].sort().at(-1);
   const sRef=stats(base.filter(p=>p.mes===mRef)), mt=metaMes(mRef,base), parcial=mRef===vigente();
   const metaSv=mt?`${chip(sRef.bruto>=mt.saving,"Na meta","Abaixo da meta")} ${mesLbl(mRef)}: ${usd(sRef.bruto)} de ${usd(mt.saving)}${parcial?" (mês em curso)":""} · meta = média do ganho negociado ${mt.lbl}`:`<span class="chip mid">Meta: precisa de meses anteriores</span>`;
   const metaMd=mt&&mt.medio?`${chip(sRef.medio>=mt.medio,"Na meta","Abaixo da meta")} ${mesLbl(mRef)}: ${usd(sRef.medio)} de ${usd(mt.medio)} · meta = média ${mt.lbl}`:`<span class="chip mid">Acompanhar tendência mensal</span>`;
@@ -349,7 +364,37 @@ function render(){
 document.querySelectorAll("select").forEach(s=>s.addEventListener("change",()=>render()));
 $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab"); if(!b)return;
   document.querySelectorAll("#tabs .tab").forEach(x=>x.classList.remove("active")); b.classList.add("active"); tabFilter=b.dataset.f; render();});
-$("mtabs").addEventListener("click",e=>{const b=e.target.closest(".mtab"); if(!b)return; periodo=b.dataset.m; prep(); render();});
+// filtro de mês no estilo do filtro do Excel: lista suspensa com caixas de seleção (um ou vários meses)
+const MESF={"01":"Janeiro","02":"Fevereiro","03":"Março","04":"Abril","05":"Maio","06":"Junho","07":"Julho","08":"Agosto","09":"Setembro","10":"Outubro","11":"Novembro","12":"Dezembro"};
+let mDraft=null;
+function mLabel(){const ms=mesesAbas(),s=[...periodo].sort();if(ms.length>1&&s.length===ms.length)return"Todos os meses";if(s.length===1)return mesLbl(s[0])+(s[0]===vigente()?" · vigente":"");return s.length+" meses ("+mesLbl(s[0])+" a "+mesLbl(s.at(-1))+")";}
+function renderMBtn(){$("mbtn").innerHTML=`<span class="mlab">Mês</span>${esc(mLabel())} <span aria-hidden="true">▾</span>`;}
+function abrirMes(){mDraft=new Set(periodo);const ms=mesesAbas().slice().reverse(),anos=[...new Set(ms.map(m=>m.slice(0,4)))];
+  $("mpanel").innerHTML=`<input type="search" class="msearch" id="msearch" placeholder="Pesquisar mês" aria-label="Pesquisar mês"><div class="mlist"><label><input type="checkbox" data-k="all"> (Selecionar tudo)</label>`+
+    anos.map(a=>`<label class="myear" data-y="${a}"><input type="checkbox" data-k="y" data-y="${a}"> ${a}</label>`+ms.filter(m=>m.startsWith(a)).map(m=>`<label class="mitem" data-m="${m}" data-t="${(MESF[m.slice(5)]+" "+mesLbl(m)+" "+a).toLowerCase()}"><input type="checkbox" data-k="m" data-m="${m}"> ${MESF[m.slice(5)]}${m===vigente()?" <small>· vigente</small>":""}</label>`).join("")).join("")+
+    `</div><div class="mfoot"><button type="button" class="mlink" data-k="vig">Só o mês vigente</button><span><button type="button" class="mok" data-k="ok">OK</button><button type="button" data-k="cancel">Cancelar</button></span></div>`;
+  $("mpanel").hidden=false;$("mbtn").setAttribute("aria-expanded","true");syncMes();$("msearch").focus();}
+function fecharMes(){$("mpanel").hidden=true;$("mbtn").setAttribute("aria-expanded","false");mDraft=null;}
+const visMes=()=>[...$("mpanel").querySelectorAll("label.mitem")].filter(l=>l.style.display!=="none").map(l=>l.dataset.m);
+function syncMes(){const P=$("mpanel"),vis=visMes();
+  P.querySelectorAll('input[data-k="m"]').forEach(i=>i.checked=mDraft.has(i.dataset.m));
+  const marca=(i,ms)=>{const n=ms.filter(m=>mDraft.has(m)).length;i.checked=ms.length>0&&n===ms.length;i.indeterminate=n>0&&n<ms.length;};
+  P.querySelectorAll('input[data-k="y"]').forEach(i=>marca(i,vis.filter(m=>m.startsWith(i.dataset.y))));
+  marca(P.querySelector('input[data-k="all"]'),vis);
+  P.querySelector('[data-k="ok"]').disabled=!mDraft.size;}
+$("mbtn").addEventListener("click",e=>{e.stopPropagation();$("mpanel").hidden?abrirMes():fecharMes();});
+$("mpanel").addEventListener("click",e=>{e.stopPropagation();const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.k==="ok"){periodo=new Set(mDraft);fecharMes();renderMBtn();render();}
+  else if(b.dataset.k==="cancel")fecharMes();
+  else if(b.dataset.k==="vig"){mDraft=new Set([vigente()]);syncMes();}});
+$("mpanel").addEventListener("change",e=>{const i=e.target;if(i.type!=="checkbox")return;const vis=visMes();
+  const alvo=i.dataset.k==="all"?vis:i.dataset.k==="y"?vis.filter(m=>m.startsWith(i.dataset.y)):[i.dataset.m];
+  alvo.forEach(m=>i.checked?mDraft.add(m):mDraft.delete(m));syncMes();});
+$("mpanel").addEventListener("input",e=>{if(e.target.id!=="msearch")return;const q=e.target.value.trim().toLowerCase();
+  $("mpanel").querySelectorAll("label.mitem").forEach(l=>l.style.display=!q||l.dataset.t.includes(q)?"":"none");
+  $("mpanel").querySelectorAll("label.myear").forEach(l=>l.style.display=[...$("mpanel").querySelectorAll(`label.mitem[data-m^="${l.dataset.y}"]`)].some(x=>x.style.display!=="none")?"":"none");syncMes();});
+document.addEventListener("click",()=>{if(!$("mpanel").hidden)fecharMes();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mpanel").hidden){fecharMes();$("mbtn").focus();}});
 $("tbody").addEventListener("click",e=>{if(e.target.closest("a"))return; const r=e.target.closest("tr.proj"); if(!r)return; const id=+r.dataset.id; abertos.has(id)?abertos.delete(id):abertos.add(id); render();});
 // ---- 3 · Prazo da PI ----
 let slaFiltro="all";
@@ -357,7 +402,7 @@ const dtBR=s=>s?s.slice(8,10)+"/"+s.slice(5,7)+" "+s.slice(11,16):"—";
 function renderSLA(){
   const S=DATA.slaPI; if(!S){$("slaKpis").innerHTML='<div class="card note">Prazo da PI ainda não calculado nesta atualização.</div>';return;}
   const comp=sel("fComprador");
-  const L=S.ciclos.filter(c=>(periodo==="all"||c.mes===periodo)&&(comp==="all"||c.comprador===comp));
+  const L=S.ciclos.filter(c=>periodo.has(c.mes)&&(comp==="all"||c.comprador===comp));
   const ent=L.filter(c=>c.entregue), ab=L.filter(c=>!c.entregue&&!c.verificar), noP=ent.filter(c=>c.noPrazo);
   const med=ent.length?ent.reduce((a,c)=>a+c.diasPI,0)/ent.length:null;
   const com=L.filter(c=>c.diasComercial!=null), aguard=L.filter(c=>c.diasComercialEmAberto!=null);
