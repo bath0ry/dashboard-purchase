@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03 09:01",
+ "atualizado": "2026-12-03 13:59",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -366,8 +366,9 @@
    "temSimLink": true,
    "nInvoices": 1,
    "sourcing": "Natália",
+   "simTentado": "2026-12-01",
+   "nota": "Planilha HÍBRIDA 'OUTLET DOS FORROS - 40HC' (03/12, Alana, com a PI 30/70) lida na aba CONVENCIONAL; o campo cliente da planilha traz 'CASA DO FORRO': conferir",
    "fornecedores": [],
-   "nota": "task sem comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -377,7 +378,9 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "simTentado": "2026-12-01",
+   "valorMercadoriaUSD": 18850,
+   "incoterm": "FOB",
+   "simFile": 7332897,
    "naoPreco": []
   },
   {
@@ -406,7 +409,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "task sem comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -416,6 +419,7 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
+   "simTentado": "2026-12-03",
    "naoPreco": []
   },
   {
@@ -447,7 +451,7 @@
    "incoterm": "EXW",
    "simFile": 7328637,
    "fornecedores": [],
-   "nota": "Projeto fechado na SOURCING TASK (coluna Purchase/Projeto Fechado); Handover - Delivery ainda não aberto. Simulação de 25/11 (cliente acrescentou 1 unidade) lida. Peças de reposição grátis (lâmina e filtro) ainda em negociação, não confirmadas.",
+   "nota": "Projeto fechado na SOURCING TASK (coluna Purchase/Projeto Fechado); Handover - Delivery ainda não aberto. Simulação de 25/11 (cliente acrescentou 1 unidade) lida. PI negociada de 03/12 inclui lâminas e filtros sobressalentes sem custo.",
    "seg": "Construção / Ferragens",
    "tipo": "—",
    "ganhoFonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
@@ -478,6 +482,13 @@
      "descricao": "Fornecedor aceitou pagamento 30/70 (30% de depósito e 70% de saldo)",
      "autor": "Paulo Cesar",
      "data": "2026-11-27",
+     "link": "https://project.chinalinktrading.com/app/tasks/26890038"
+    },
+    {
+     "tipo": "Peças de reposição grátis",
+     "descricao": "Fornecedora enviará lâminas e filtros sobressalentes junto com o produto, sem custo (PI negociada)",
+     "autor": "Paulo Cesar",
+     "data": "2026-12-03",
      "link": "https://project.chinalinktrading.com/app/tasks/26890038"
     }
    ]
@@ -2786,7 +2797,7 @@
    "comp": "Victor Augusto",
    "temGanho": true,
    "ganhoTexto": "USD 3.410",
-   "ganhoInformado": 220,
+   "ganhoInformado": 0,
    "ganhoPct": null,
    "temOff": true,
    "off": "30%",
@@ -2797,16 +2808,16 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26912917",
    "simTentado": "2026-11-17",
-   "nota": "30/11: troca dos motores (500 W etiquetados como 1000 W) custa US$ 3.190, paga com o ganho; sem comissão ao fornecedor. Restam US$ 220 de ganho — confirmar",
+   "nota": "03/12: ganho de US$ 3.410 todo consumido pela troca dos motores (US$ 3.190) e pela comissão do sourcing externo (US$ 360); perda final de US$ 140 para a China Link",
    "fornecedores": [],
    "seg": "Autopeças / Motos",
    "tipo": "—",
-   "ganhoFonte": "handover/projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
+   "ganhoFonte": "projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
    "ganhoComentario": {
-    "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
-    "link": "https://project.chinalinktrading.com/app/tasks/26742066",
-    "autor": "Vincenzo Calcopietro / comercial",
-    "data": "2026-11-30"
+    "texto": "Já batemos com o Philippe e vamos seguir com o pagamento. Ao final, vamos ter uma perda de USD 140, considerando a perca do ganho e o pagamento da comissão do sourcing externo.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26742116",
+    "autor": "Vincenzo Calcopietro",
+    "data": "2026-12-03"
    },
    "historicoGanho": [
     {
@@ -2850,24 +2861,31 @@
      "autor": "Vincenzo Calcopietro",
      "texto": "Fornecedor cobra US$ 3.190 (motores novos + mão de obra) pela troca; comercial (30/11): seguir usando o valor do ganho e não pagar comissão ao fornecedor. Sobram US$ 220 do ganho de US$ 3.410",
      "link": "https://project.chinalinktrading.com/app/tasks/26742066"
+    },
+    {
+     "data": "2026-12-03",
+     "valor": 0,
+     "autor": "Vincenzo Calcopietro",
+     "texto": "Alinhado com o Philippe: segue o pagamento de US$ 3.190 ao fornecedor pela troca dos motores. Ao final, perda de US$ 140 considerando a perda do ganho e o pagamento da comissão do sourcing externo",
+     "link": "https://project.chinalinktrading.com/app/tasks/26742116"
     }
    ],
+   "colchao": {
+    "valor": 3410,
+    "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (US$ 3.190) e a comissão do sourcing externo (US$ 360) consumiram todo o ganho de US$ 3.410, com perda final de US$ 140 (03/12)",
+    "autor": "Vincenzo Calcopietro",
+    "data": "2026-12-03",
+    "texto": "Já batemos com o Philippe e vamos seguir com o pagamento. Ao final, vamos ter uma perda de USD 140, considerando a perca do ganho e o pagamento da comissão do sourcing externo.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26742116"
+   },
    "ganhoInicial": 3410,
-   "ganho": 220,
-   "colchaoUSD": 3190,
+   "ganho": 0,
+   "colchaoUSD": 3410,
    "ganhoBruto": 3410,
    "fornCliente": false,
-   "status": "ganho",
+   "status": "consumido",
    "revisar": false,
-   "naoPreco": [],
-   "colchao": {
-    "valor": 3190,
-    "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (novos + mão de obra) custa US$ 3.190, pagos com o ganho; a comissão de US$ 360 ao fornecedor foi cancelada (30/11)",
-    "autor": "Vincenzo Calcopietro",
-    "data": "2026-11-30",
-    "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
-    "link": "https://project.chinalinktrading.com/app/tasks/26742066"
-   }
+   "naoPreco": []
   },
   {
    "id": 26912801,
@@ -5921,7 +5939,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26606011",
    "fornecedores": [],
-   "nota": "",
+   "nota": "sem anexos nos comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -5931,6 +5949,7 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
+   "simTentado": "2026-12-03",
    "naoPreco": []
   },
   {

@@ -84,7 +84,7 @@
   "incoterm": "EXW",
   "simFile": 7328637,
   "fornecedores": [],
-  "nota": "Projeto fechado na SOURCING TASK (coluna Purchase/Projeto Fechado); Handover - Delivery ainda não aberto. Simulação de 25/11 (cliente acrescentou 1 unidade) lida. Peças de reposição grátis (lâmina e filtro) ainda em negociação, não confirmadas.",
+  "nota": "Projeto fechado na SOURCING TASK (coluna Purchase/Projeto Fechado); Handover - Delivery ainda não aberto. Simulação de 25/11 (cliente acrescentou 1 unidade) lida. PI negociada de 03/12 inclui lâminas e filtros sobressalentes sem custo.",
   "seg": "Construção / Ferragens",
   "tipo": "—",
   "ganhoFonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
@@ -115,6 +115,13 @@
     "descricao": "Fornecedor aceitou pagamento 30/70 (30% de depósito e 70% de saldo)",
     "autor": "Paulo Cesar",
     "data": "2026-11-27",
+    "link": "https://project.chinalinktrading.com/app/tasks/26890038"
+   },
+   {
+    "tipo": "Peças de reposição grátis",
+    "descricao": "Fornecedora enviará lâminas e filtros sobressalentes junto com o produto, sem custo (PI negociada)",
+    "autor": "Paulo Cesar",
+    "data": "2026-12-03",
     "link": "https://project.chinalinktrading.com/app/tasks/26890038"
    }
   ]

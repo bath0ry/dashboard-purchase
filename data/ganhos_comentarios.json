@@ -323,13 +323,13 @@
   "nota": "Ganho achado só na SOURCING TASK (Purchase/Projeto Fechado); o formulário de handover diz 'sem ganho'. Conferir o valor: a PI da Holly é de US$ 2.592,80"
  },
  "26912918": {
-  "ganhoUSD": 220,
+  "ganhoUSD": 0,
   "ganhoInicialUSD": 3410,
-  "fonte": "handover/projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
-  "autor": "Vincenzo Calcopietro / comercial",
-  "data": "2026-11-30",
-  "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
-  "link": "https://project.chinalinktrading.com/app/tasks/26742066",
+  "fonte": "projeto de importação (Importação - P1 - Centro Automotivo Ibipitanga)",
+  "autor": "Vincenzo Calcopietro",
+  "data": "2026-12-03",
+  "texto": "Já batemos com o Philippe e vamos seguir com o pagamento. Ao final, vamos ter uma perda de USD 140, considerando a perca do ganho e o pagamento da comissão do sourcing externo.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26742116",
   "historico": [
    {
     "data": "2026-10-20",
@@ -372,17 +372,24 @@
     "autor": "Vincenzo Calcopietro",
     "texto": "Fornecedor cobra US$ 3.190 (motores novos + mão de obra) pela troca; comercial (30/11): seguir usando o valor do ganho e não pagar comissão ao fornecedor. Sobram US$ 220 do ganho de US$ 3.410",
     "link": "https://project.chinalinktrading.com/app/tasks/26742066"
+   },
+   {
+    "data": "2026-12-03",
+    "valor": 0,
+    "autor": "Vincenzo Calcopietro",
+    "texto": "Alinhado com o Philippe: segue o pagamento de US$ 3.190 ao fornecedor pela troca dos motores. Ao final, perda de US$ 140 considerando a perda do ganho e o pagamento da comissão do sourcing externo",
+    "link": "https://project.chinalinktrading.com/app/tasks/26742116"
    }
   ],
   "colchao": {
-   "valor": 3190,
-   "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (novos + mão de obra) custa US$ 3.190, pagos com o ganho; a comissão de US$ 360 ao fornecedor foi cancelada (30/11)",
+   "valor": 3410,
+   "motivo": "Erro de especificação: PI do fornecedor com motor de 500 W etiquetado como 1000 W. A troca dos motores (US$ 3.190) e a comissão do sourcing externo (US$ 360) consumiram todo o ganho de US$ 3.410, com perda final de US$ 140 (03/12)",
    "autor": "Vincenzo Calcopietro",
-   "data": "2026-11-30",
-   "texto": "Para realizar a substituição dos motores, o fornecedor solicitou o pagamento de USD 3.190,00, valor que contempla os custos dos novos motores e da mão de obra necessária para a troca. [...] esse valor será integralmente descontado do pagamento dos 70% restantes",
-   "link": "https://project.chinalinktrading.com/app/tasks/26742066"
+   "data": "2026-12-03",
+   "texto": "Já batemos com o Philippe e vamos seguir com o pagamento. Ao final, vamos ter uma perda de USD 140, considerando a perca do ganho e o pagamento da comissão do sourcing externo.",
+   "link": "https://project.chinalinktrading.com/app/tasks/26742116"
   },
-  "nota": "30/11: troca dos motores (500 W etiquetados como 1000 W) custa US$ 3.190, paga com o ganho; sem comissão ao fornecedor. Restam US$ 220 de ganho — confirmar"
+  "nota": "03/12: ganho de US$ 3.410 todo consumido pela troca dos motores (US$ 3.190) e pela comissão do sourcing externo (US$ 360); perda final de US$ 140 para a China Link"
  },
  "26931890": {
   "ganhoUSD": 0,
