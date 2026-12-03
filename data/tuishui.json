@@ -1,5 +1,8 @@
 {
  "vinculo": {},
+ "mes": {
+  "LMSTORE|P1": "2026-11"
+ },
  "itens": [
   {
    "data": "2026-12-01",
@@ -16,7 +19,8 @@
    "lucroUSD": 1483.63,
    "status": "Awaiting data",
    "faltando": "中文品名 · HS ·",
-   "projeto": 26743306
+   "projeto": 26743306,
+   "mes": "2026-11"
   },
   {
    "data": "2026-12-01",
