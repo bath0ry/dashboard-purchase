@@ -489,5 +489,25 @@
    "link": "https://project.chinalinktrading.com/app/tasks/26994694"
   },
   "nota": "Ganho de US$ 100 abatido por erro de cotação. Conferir escavadeira: PI US$ 14.500 (com caixa de madeira) × US$ 13.800 na simulação"
+ },
+ "27087772": {
+  "temGanho": true,
+  "ganhoUSD": 600,
+  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
+  "autor": "Paulo Cesar",
+  "data": "2026-12-01",
+  "texto": "Segue PI. Ganho: 600USD",
+  "link": "https://project.chinalinktrading.com/app/tasks/26946593",
+  "historico": [
+   {
+    "data": "2026-12-01",
+    "valor": 600,
+    "autor": "Paulo Cesar",
+    "texto": "Segue PI. Ganho: 600USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26946593"
+   }
+  ],
+  "nota": "Ganho registrado na SOURCING TASK › Purchase/Projeto Fechado (01/12, Paulo Cesar); o formulário de Handover - Delivery (02/12) marca 'sem ganho' — a sourcing task prevalece. Handover aberto como 'POLARIS SOLUÇÕES - CH AUTOMACAO' (Conta e Ordem)",
+  "naoPreco": []
  }
 }
