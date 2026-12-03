@@ -178,7 +178,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "tuishuiUSD": 535.98
   },
   {
    "id": 27083954,
@@ -4631,7 +4632,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "tuishuiUSD": 1483.63
   },
   {
    "id": 26741932,
@@ -9766,6 +9768,45 @@
     "noPrazo": null,
     "atrasada": true,
     "verificar": "PI não está nos comentários da sourcing task, mas o Sales Support foi criado em 2026-07-10"
+   }
+  ]
+ },
+ "tuishui": {
+  "fonte": "Tuishui_Refund_Control_v2.xlsx (Google Drive, Paulo Cesar Gomes)",
+  "itens": [
+   {
+    "data": "2026-12-01",
+    "cliente": "LMSTORE",
+    "pedido": "P1",
+    "fornecedor": "",
+    "contratoCNY": 149202,
+    "taxPoints": 0.08,
+    "rebateRate": 0.13,
+    "clientePagouCNY": 141977.5,
+    "rebateCNY": 17164.83,
+    "lucroCNY": 9940.33,
+    "taxa": 6.7,
+    "lucroUSD": 1483.63,
+    "status": "Awaiting data",
+    "faltando": "中文品名 · HS ·",
+    "projeto": 26743306
+   },
+   {
+    "data": "2026-12-01",
+    "cliente": "BRUNO COMERCIO",
+    "pedido": "P2",
+    "fornecedor": "",
+    "contratoCNY": 110959,
+    "taxPoints": 0.07,
+    "rebateRate": 0.13,
+    "clientePagouCNY": 101784.9,
+    "rebateCNY": 12765.19,
+    "lucroCNY": 3591.09,
+    "taxa": 6.7,
+    "lucroUSD": 535.98,
+    "status": "Awaiting data",
+    "faltando": "中文品名 ·",
+    "projeto": 27083955
    }
   ]
  }
