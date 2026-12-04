@@ -500,11 +500,11 @@
  "27087772": {
   "temGanho": true,
   "ganhoUSD": 600,
-  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
-  "autor": "Paulo Cesar",
-  "data": "2026-12-01",
-  "texto": "Segue PI. Ganho: 600USD",
-  "link": "https://project.chinalinktrading.com/app/tasks/26946593",
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-02",
+  "texto": "Ganho (US$) 600,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
   "historico": [
    {
     "data": "2026-12-01",
@@ -512,10 +512,18 @@
     "autor": "Paulo Cesar",
     "texto": "Segue PI. Ganho: 600USD",
     "link": "https://project.chinalinktrading.com/app/tasks/26946593"
+   },
+   {
+    "data": "2026-12-02",
+    "valor": 600,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · PROTETOR DPS · WENZHOU CHANGSONG ELECTRIC CO., LTD.",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
    }
   ],
-  "nota": "Ganho registrado na SOURCING TASK › Purchase/Projeto Fechado (01/12, Paulo Cesar); o formulário de Handover - Delivery (02/12) marca 'sem ganho' — a sourcing task prevalece. Handover aberto como 'POLARIS SOLUÇÕES - CH AUTOMACAO' (Conta e Ordem)",
-  "naoPreco": []
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "naoPreco": [],
+  "ganhoInicialUSD": 600
  },
  "27093092": {
   "temGanho": true,

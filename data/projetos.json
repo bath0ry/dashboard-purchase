@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 10:06",
+ "atualizado": "2026-12-04 10:14",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -42,6 +42,70 @@
    "revisar": false,
    "simTentado": "2026-12-04",
    "naoPreco": []
+  },
+  {
+   "id": 26936353,
+   "link": "https://project.chinalinktrading.com/app/tasks/26936353",
+   "origem": "SOURCING TASK (sem handover)",
+   "task": "RABBITSHOP (Gustavo Merighi)",
+   "cliente": "RABBITSHOP",
+   "comercial": "Gustavo Merighi",
+   "data": "2026-12-04",
+   "mes": "2026-12",
+   "concluida": false,
+   "pedido": "1",
+   "qtdFornecedores": "1",
+   "operacao": "",
+   "comp": "Paulo Cesar Gomes",
+   "temGanho": true,
+   "ganhoTexto": "570.0USD",
+   "ganhoInformado": 0,
+   "ganhoPct": null,
+   "temOff": false,
+   "off": "",
+   "certificacao": "",
+   "chinaMember": "",
+   "beneficio": "",
+   "temSimLink": false,
+   "nInvoices": 0,
+   "fornecedores": [
+    "Shenzhen Cowon Technology Limited"
+   ],
+   "nota": "Projeto ainda sem Handover - Delivery. Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+   "seg": "Elétrico / Energia",
+   "tipo": "—",
+   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+   "ganhoComentario": {
+    "texto": "Ganho de produto · CARREGADOR E BATERIA · Shenzhen Cowon Technology Limited · Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-04"
+   },
+   "historicoGanho": [
+    {
+     "data": "2026-12-04",
+     "valor": 570,
+     "autor": "planilha de ganhos",
+     "texto": "Ganho de produto · CARREGADOR E BATERIA · Shenzhen Cowon Technology Limited · Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+    }
+   ],
+   "ganho": 0,
+   "ganhoInicial": 570,
+   "colchaoUSD": 570,
+   "ganhoBruto": 570,
+   "fornCliente": false,
+   "status": "consumido",
+   "revisar": false,
+   "naoPreco": [],
+   "colchao": {
+    "valor": 570,
+    "motivo": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-04",
+    "texto": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
   },
   {
    "id": 27093092,
@@ -142,10 +206,10 @@
    "nInvoices": 1,
    "sourcing": "Lucas Miguel",
    "fornecedores": [],
-   "nota": "Ganho registrado na SOURCING TASK › Purchase/Projeto Fechado (01/12, Paulo Cesar); o formulário de Handover - Delivery (02/12) marca 'sem ganho' — a sourcing task prevalece. Handover aberto como 'POLARIS SOLUÇÕES - CH AUTOMACAO' (Conta e Ordem)",
+   "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
    "seg": "Elétrico / Energia",
    "tipo": "—",
-   "ganhoFonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
+   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
    "ganho": 600,
    "colchaoUSD": 0,
    "ganhoBruto": 600,
@@ -153,10 +217,10 @@
    "status": "ganho",
    "revisar": false,
    "ganhoComentario": {
-    "texto": "Segue PI. Ganho: 600USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26946593",
-    "autor": "Paulo Cesar",
-    "data": "2026-12-01"
+    "texto": "Ganho (US$) 600,00 na planilha",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-02"
    },
    "historicoGanho": [
     {
@@ -165,12 +229,20 @@
      "autor": "Paulo Cesar",
      "texto": "Segue PI. Ganho: 600USD",
      "link": "https://project.chinalinktrading.com/app/tasks/26946593"
+    },
+    {
+     "data": "2026-12-02",
+     "valor": 600,
+     "autor": "planilha de ganhos",
+     "texto": "Ganho de produto · PROTETOR DPS · WENZHOU CHANGSONG ELECTRIC CO., LTD.",
+     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
     }
    ],
    "valorMercadoriaUSD": 33000,
    "incoterm": "FOB",
    "simFile": 7330763,
-   "naoPreco": []
+   "naoPreco": [],
+   "ganhoInicial": 600
   },
   {
    "id": 27087676,

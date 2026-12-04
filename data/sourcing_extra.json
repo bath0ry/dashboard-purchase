@@ -54,5 +54,69 @@
   "status": "ganho",
   "revisar": false,
   "naoPreco": []
+ },
+ "26936353": {
+  "id": 26936353,
+  "link": "https://project.chinalinktrading.com/app/tasks/26936353",
+  "origem": "SOURCING TASK (sem handover)",
+  "task": "RABBITSHOP (Gustavo Merighi)",
+  "cliente": "RABBITSHOP",
+  "comercial": "Gustavo Merighi",
+  "data": "2026-12-04",
+  "mes": "2026-12",
+  "concluida": false,
+  "pedido": "1",
+  "qtdFornecedores": "1",
+  "operacao": "",
+  "comp": "Paulo Cesar Gomes",
+  "temGanho": true,
+  "ganhoTexto": "570.0USD",
+  "ganhoInformado": 0,
+  "ganhoPct": null,
+  "temOff": false,
+  "off": "",
+  "certificacao": "",
+  "chinaMember": "",
+  "beneficio": "",
+  "temSimLink": false,
+  "nInvoices": 0,
+  "fornecedores": [
+   "Shenzhen Cowon Technology Limited"
+  ],
+  "nota": "Projeto ainda sem Handover - Delivery. Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "seg": "Elétrico / Energia",
+  "tipo": "—",
+  "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "ganhoComentario": {
+   "texto": "Ganho de produto · CARREGADOR E BATERIA · Shenzhen Cowon Technology Limited · Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+   "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+   "autor": "planilha de ganhos",
+   "data": "2026-12-04"
+  },
+  "historicoGanho": [
+   {
+    "data": "2026-12-04",
+    "valor": 570,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · CARREGADOR E BATERIA · Shenzhen Cowon Technology Limited · Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ],
+  "ganho": 0,
+  "ganhoInicial": 570,
+  "colchaoUSD": 570,
+  "ganhoBruto": 570,
+  "fornCliente": false,
+  "status": "consumido",
+  "revisar": false,
+  "naoPreco": [],
+  "colchao": {
+   "valor": 570,
+   "motivo": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+   "autor": "planilha de ganhos",
+   "data": "2026-12-04",
+   "texto": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
+   "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+  }
  }
 }
