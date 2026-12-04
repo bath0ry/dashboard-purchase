@@ -516,5 +516,40 @@
   ],
   "nota": "Ganho registrado na SOURCING TASK › Purchase/Projeto Fechado (01/12, Paulo Cesar); o formulário de Handover - Delivery (02/12) marca 'sem ganho' — a sourcing task prevalece. Handover aberto como 'POLARIS SOLUÇÕES - CH AUTOMACAO' (Conta e Ordem)",
   "naoPreco": []
+ },
+ "27093092": {
+  "temGanho": true,
+  "ganhoUSD": 50,
+  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
+  "autor": "Paulo Cesar",
+  "data": "2026-11-27",
+  "texto": "Segue PI. Ganho: 50USD. Negociado termo de pagamento para 30/70.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26890038",
+  "historico": [
+   {
+    "data": "2026-11-27",
+    "valor": 50,
+    "autor": "Paulo Cesar",
+    "texto": "Segue PI. Ganho: 50USD. Negociado termo de pagamento para 30/70.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26890038"
+   }
+  ],
+  "nota": "Ganho registrado na SOURCING TASK › Purchase/Projeto Fechado (27/11, Paulo Cesar); Handover - Delivery aberto em 03/12 como 'NovaLuz' com o mesmo ganho de US$ 50 (formulário: '50$')",
+  "naoPreco": [
+   {
+    "tipo": "Termo de pagamento",
+    "descricao": "Fornecedor aceitou pagamento 30/70 (30% de depósito e 70% de saldo)",
+    "autor": "Paulo Cesar",
+    "data": "2026-11-27",
+    "link": "https://project.chinalinktrading.com/app/tasks/26890038"
+   },
+   {
+    "tipo": "Peças de reposição grátis",
+    "descricao": "Fornecedora enviará lâminas e filtros sobressalentes junto com o produto, sem custo (PI negociada)",
+    "autor": "Paulo Cesar",
+    "data": "2026-12-03",
+    "link": "https://project.chinalinktrading.com/app/tasks/26890038"
+   }
+  ]
  }
 }
