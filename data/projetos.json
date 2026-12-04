@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 13:58",
+ "atualizado": "2026-12-04 16:46",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -51,7 +51,7 @@
    "comercial": "Thadeu Friederichs",
    "data": "2026-12-04",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "31",
    "qtdFornecedores": "2",
    "operacao": "Direto",
@@ -538,9 +538,9 @@
    "qtdFornecedores": "1",
    "operacao": "Direto",
    "comp": "Paulo Cesar Gomes",
-   "temGanho": false,
+   "temGanho": true,
    "ganhoTexto": "",
-   "ganhoInformado": null,
+   "ganhoInformado": 130,
    "ganhoPct": null,
    "temOff": true,
    "off": "40%",
@@ -550,18 +550,34 @@
    "temSimLink": true,
    "nInvoices": 1,
    "sourcing": "Caio Santos",
+   "simTentado": "2026-12-01",
+   "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
    "fornecedores": [],
-   "nota": "task sem comentários",
    "seg": "A classificar",
    "tipo": "—",
-   "ganhoFonte": "",
-   "ganho": 0,
+   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+   "ganho": 130,
    "colchaoUSD": 0,
-   "ganhoBruto": 0,
+   "ganhoBruto": 130,
    "fornCliente": false,
-   "status": "sem",
+   "status": "ganho",
    "revisar": false,
-   "simTentado": "2026-12-01",
+   "ganhoComentario": {
+    "texto": "Ganho (US$) 130,00 na planilha",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-04"
+   },
+   "historicoGanho": [
+    {
+     "data": "2026-12-04",
+     "valor": 130,
+     "autor": "planilha de ganhos",
+     "texto": "Ganho de produto · Heat Resistant Latex Rubber Thread · FILATEX VECHUKUNNEL PVT LTD",
+     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+    }
+   ],
+   "ganhoInicial": 130,
    "naoPreco": []
   },
   {

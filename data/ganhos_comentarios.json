@@ -497,6 +497,27 @@
   },
   "nota": "Ganho de US$ 100 abatido por erro de cotação. Conferir escavadeira: PI US$ 14.500 (com caixa de madeira) × US$ 13.800 na simulação"
  },
+ "27081183": {
+  "temGanho": true,
+  "ganhoUSD": 130,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-04",
+  "texto": "Ganho (US$) 130,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "historico": [
+   {
+    "data": "2026-12-04",
+    "valor": 130,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · Heat Resistant Latex Rubber Thread · FILATEX VECHUKUNNEL PVT LTD",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ],
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "naoPreco": [],
+  "ganhoInicialUSD": 130
+ },
  "27087772": {
   "temGanho": true,
   "ganhoUSD": 600,
