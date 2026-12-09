@@ -1,326 +1,109 @@
 {
- "26475342": {
-  "temGanho": false,
+ "26994694": {
   "ganhoUSD": 0,
-  "fonte": "comentário de Handover do projeto de importação (Erika) em 2026-07-20",
-  "autor": "Handover do projeto de importação (Erika)",
-  "data": "2026-07-20",
-  "texto": "Ganho no pedido: $ 0.0",
-  "link": "https://project.chinalinktrading.com/app/tasks/26436481",
+  "ganhoInicialUSD": 100,
+  "fonte": "PI do fornecedor × simulação (arquivos da task)",
+  "autor": "Paulo Cesar",
+  "data": "2026-11-16",
+  "texto": "Na simulação está por 4.019,85USD. Com minha PI negociada chegamos no valor de 4.033,85USD. Fica pendente uma diferença de 14USD para o cliente.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26994694",
+  "calculo": "Irrigação: aspersor RL5100 negociado de US$ 3,00 para US$ 2,90 × 1.000 un = US$ 100 de ganho. Caixa de válvula 12\" estava a US$ 3,50 na simulação e o fornecedor cobra US$ 7,30 × 30 un = US$ 114 a mais. O ganho cobriu o erro e restam US$ 14 para o cliente (simulação final US$ 19.533,85).",
   "historico": [
    {
-    "data": "2026-07-13",
-    "valor": null,
-    "autor": "formulário",
-    "texto": "Tem ganho? Sim (sem valor)",
-    "link": "https://project.chinalinktrading.com/app/tasks/26475342"
+    "data": "2026-11-16",
+    "valor": 100,
+    "autor": "Paulo Cesar",
+    "texto": "PI negociada: aspersor de US$ 3,00 para US$ 2,90 (1.000 un)",
+    "link": "https://project.chinalinktrading.com/app/tasks/26994694"
    },
    {
-    "data": "2026-07-18",
-    "valor": null,
-    "autor": "Sally Sepulveda",
-    "texto": "Não temos a simulação, seria como o do cliente peletize.",
-    "link": "https://project.chinalinktrading.com/app/tasks/26475342"
-   },
-   {
-    "data": "2026-07-20",
+    "data": "2026-11-16",
     "valor": 0,
-    "autor": "Erika (handover Importação - P1 - GTI)",
-    "texto": "Ganho no pedido: $ 0.0",
-    "link": "https://project.chinalinktrading.com/app/tasks/26436481"
-   }
-  ],
-  "nota": "Formulário marcava ganho sem valor; o handover do projeto de importação (20/07) registra 'Ganho no pedido: $ 0.0' — tratado como sem ganho"
- },
- "26508924": {
-  "ganhoUSD": 0,
-  "ganhoInicialUSD": 956.43,
-  "fonte": "comentário de Nívia em 2026-11-04",
-  "autor": "Nívia",
-  "data": "2026-11-04",
-  "texto": "Segue em anexo simulação atualizada SEM GANHO!",
-  "link": "https://project.chinalinktrading.com/app/tasks/26265064",
-  "historico": [
-   {
-    "data": "2026-07-21",
-    "valor": 956.43,
-    "autor": "formulário",
-    "texto": "$956,43",
-    "link": "https://project.chinalinktrading.com/app/tasks/26508924"
-   },
-   {
-    "data": "2026-11-04",
-    "valor": 0,
-    "autor": "Nívia",
-    "texto": "simulação atualizada SEM GANHO!",
-    "link": "https://project.chinalinktrading.com/app/tasks/26265064"
+    "autor": "Paulo Cesar",
+    "texto": "Ganho usado para cobrir o erro de cotação da caixa de válvula; diferença de US$ 14 fica para o cliente",
+    "link": "https://project.chinalinktrading.com/app/tasks/26994694"
    }
   ],
   "colchao": {
-   "valor": 956.43,
-   "motivo": "Ganho retirado na simulação atualizada (motivo não descrito na task)",
-   "autor": "Nívia",
-   "data": "2026-11-04",
-   "texto": "Segue em anexo simulação atualizada SEM GANHO!",
-   "link": "https://project.chinalinktrading.com/app/tasks/26265064"
+   "valor": 100,
+   "motivo": "Erro de cotação: caixa de válvula 12\" a US$ 3,50 na simulação, fornecedor cobra US$ 7,30 (+US$ 114). O ganho do aspersor cobriu o erro",
+   "autor": "Paulo Cesar",
+   "data": "2026-11-16",
+   "texto": "Com minha PI negociada chegamos no valor de 4.033,85USD. Fica pendente uma diferença de 14USD para o cliente.",
+   "link": "https://project.chinalinktrading.com/app/tasks/26994694"
   },
-  "nota": ""
+  "nota": "Ganho de US$ 100 abatido por erro de cotação. Conferir escavadeira: PI US$ 14.500 (com caixa de madeira) × US$ 13.800 na simulação"
  },
- "26536292": {
-  "ganhoUSD": 1122,
-  "fonte": "Simulação × PIs dos fornecedores (arquivos)",
-  "autor": "Jonathan Corrêa",
-  "data": "2026-08-04",
-  "texto": "Em anexo a PI dos 3 fornecedores da simulação, por favor atenção ao ganho de produto nas 3 PIs.",
-  "link": "https://project.chinalinktrading.com/app/tasks/26536292",
-  "calculo": "Iluminação (Jiang): simulação US$ 17.450,80 × PI US$ 17.047,00 = US$ 403,80. Sonofletores (Lingyin): 504 × (US$ 12,60 − 12,00) = US$ 302,40. Painel sanduíche (Hengshui): 630 m × (US$ 12,66 − 12,00) = US$ 415,80. Total US$ 1.122,00.",
-  "nota": "Ganho calculado pelos arquivos. A PI do painel ainda está com 876 m² (simulação 630) e o projeto foi pausado em 05/08: confirmar"
+ "26987151": {
+  "ganhoUSD": 200,
+  "ganhoInicialUSD": 40,
+  "fonte": "comentário de Paulo Cesar em 2026-11-19",
+  "autor": "Paulo Cesar",
+  "data": "2026-11-19",
+  "texto": "Segue PI. Ganho: 200USD",
+  "link": "https://project.chinalinktrading.com/app/tasks/26613060",
+  "historico": [
+   {
+    "data": "2026-11-09",
+    "valor": 40,
+    "autor": "Erika Matos / Antonio Rosa",
+    "texto": "Diferença de 40 USD, posso deixar de ganho? — pode sim",
+    "link": "https://project.chinalinktrading.com/app/tasks/26987151"
+   },
+   {
+    "data": "2026-11-19",
+    "valor": 200,
+    "autor": "Paulo Cesar",
+    "texto": "PI atualizada (BRTW20261023CXN) após nova simulação de 17/11. Ganho: 200USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26613060"
+   }
+  ],
+  "nota": "Ganho subiu de US$ 40 para US$ 200 com a PI atualizada de 19/11 (SOURCING TASK › Purchase/Projeto Fechado). PI de 17 MB não foi baixada para conferência item a item"
  },
- "26562821": {
-  "ganhoUSD": 838.55,
+ "26940821": {
+  "ganhoUSD": 858.36,
   "fonte": "PI CLT × PI do fornecedor (arquivos)",
-  "autor": "Thiago Masaki",
-  "data": "2026-08-13",
-  "texto": "A diferença no valor se trata de um ganho de produto",
-  "link": "https://project.chinalinktrading.com/app/tasks/26562821",
-  "calculo": "PI CLT: 2.705 escoras × US$ 9,98 = US$ 26.995,90. PI do fornecedor (Guangzhou AJ, 11/08): 2.705 × US$ 9,67 = US$ 26.157,35. Ganho de produto = US$ 838,55 (US$ 0,31 por peça). As taxas locais FOB de US$ 1.640 da PI do fornecedor ficam fora da conta.",
-  "nota": "Ganho de produto calculado pelos arquivos"
+  "autor": "Cálculo nos arquivos",
+  "data": "2026-11-09",
+  "texto": "Formulário: Tem ganho? Sim (sem valor). Valor calculado comparando a PI CLT enviada ao cliente com a PI do fornecedor.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26940821",
+  "calculo": "PI CLT ao cliente US$ 23.113,16 (sem bank fee) − PI do fornecedor Haining Longtime 26A11NJR01 US$ 22.254,80 = US$ 858,36. A maior parte vem do painel ripado (US$ 2,10 ao cliente × US$ 1,63 do fornecedor, 4.000 pç).",
+  "nota": "Ganho calculado pelos arquivos (formulário sem valor)"
  },
- "26569847": {
-  "ganhoUSD": 0,
-  "ganhoInicialUSD": 680,
-  "fonte": "comentário de Sabrina Rocha em 2026-09-21",
-  "autor": "Sabrina Rocha",
-  "data": "2026-09-21",
-  "texto": "Vamos seguir sem ganho mesmo, pois o fornecedor mudou o valor por conta do incoterm.",
-  "link": "https://project.chinalinktrading.com/app/tasks/25837192",
-  "historico": [
-   {
-    "data": "2026-08-04",
-    "valor": 680,
-    "autor": "Erika Matos",
-    "texto": "Pedido com 680 USD de ganho e 30% de extra.",
-    "link": "https://project.chinalinktrading.com/app/tasks/25837192"
-   },
-   {
-    "data": "2026-09-21",
-    "valor": 0,
-    "autor": "Sabrina Rocha",
-    "texto": "Vamos seguir sem ganho… fornecedor mudou o valor por conta do incoterm.",
-    "link": "https://project.chinalinktrading.com/app/tasks/25837192"
-   }
-  ],
-  "colchao": {
-   "valor": 680,
-   "motivo": "Fornecedor mudou o preço por causa do incoterm",
-   "autor": "Sabrina Rocha",
-   "data": "2026-09-21",
-   "texto": "Vamos seguir sem ganho mesmo, pois o fornecedor mudou o valor por conta do incoterm.",
-   "link": "https://project.chinalinktrading.com/app/tasks/25837192"
-  },
-  "nota": ""
- },
- "26611823": {
-  "ganhoUSD": 635.6,
-  "ganhoInicialUSD": 655.42,
-  "fonte": "comentário de Erika Matos em 2026-10-22",
-  "autor": "Erika Matos",
-  "data": "2026-10-22",
-  "texto": "Bom dia ganho de 635,6USD",
-  "link": "https://project.chinalinktrading.com/app/tasks/26283114",
-  "historico": [
-   {
-    "data": "2026-08-18",
-    "valor": 655.42,
-    "autor": "Arthur Leite",
-    "texto": "Ganho de 655,42USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26611823"
-   },
-   {
-    "data": "2026-10-22",
-    "valor": 635.6,
-    "autor": "Erika Matos",
-    "texto": "ganho de 635,6USD (após PI atualizada em 30/09)",
-    "link": "https://project.chinalinktrading.com/app/tasks/26283114"
-   }
-  ],
-  "colchao": {
-   "valor": 19.82,
-   "motivo": "PI do fornecedor atualizada após o handover; ganho recalculado",
-   "autor": "Erika Matos",
-   "data": "2026-10-22",
-   "texto": "Bom dia ganho de 635,6USD",
-   "link": "https://project.chinalinktrading.com/app/tasks/26283114"
-  },
-  "nota": "só PI do fornecedor em PDF nos comentários"
- },
- "26657425": {
-  "ganhoUSD": 161,
-  "ganhoInicialUSD": 155.6,
-  "fonte": "comentário de Erika Matos em 2026-11-18",
-  "autor": "Erika Matos",
-  "data": "2026-11-18",
-  "texto": "Bom dia, retiraremos do ganho 50USD (personalização da Minolta). Alinhamos com o Antonio Rosa. Ganho ficou 161 USD",
-  "link": "https://project.chinalinktrading.com/app/tasks/26595441",
-  "historico": [
-   {
-    "data": "2026-08-24",
-    "valor": 155.6,
-    "autor": "Rhaissa Leite",
-    "texto": "Total de ganho: 155,6USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26657425"
-   },
-   {
-    "data": "2026-08-26",
-    "valor": 211.03,
-    "autor": "Rhaissa Leite",
-    "texto": "Após correção com a fornecedora, o ganho atual é de 211,03",
-    "link": "https://project.chinalinktrading.com/app/tasks/26657425"
-   },
-   {
-    "data": "2026-11-18",
-    "valor": 161,
-    "autor": "Erika Matos",
-    "texto": "Retiraremos do ganho 50USD (personalização da Minolta)… Ganho ficou 161 USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595441"
-   }
-  ],
-  "colchao": {
-   "valor": 50.03,
-   "motivo": "Personalização da Minolta paga com o ganho (alinhado com o comercial Antonio Rosa); ganho caiu de US$ 211,03 para US$ 161",
-   "autor": "Erika Matos",
-   "data": "2026-11-18",
-   "texto": "Bom dia, retiraremos do ganho 50USD (personalização da Minolta). Alinhamos com o Antonio Rosa. Ganho ficou 161 USD",
-   "link": "https://project.chinalinktrading.com/app/tasks/26595441"
-  },
-  "nota": ""
- },
- "26741932": {
-  "ganhoUSD": 135,
-  "fonte": "comentário de Jonathan Corrêa em 2026-09-10",
-  "autor": "Jonathan Corrêa",
-  "data": "2026-09-10",
-  "texto": "Foi 1% de ganho 135 dolares",
-  "link": "https://project.chinalinktrading.com/app/tasks/26741932",
-  "nota": "Ganho de 1% confirmado em US$ 135 na conversa"
- },
- "26764872": {
-  "naoPreco": [
-   {
-    "tipo": "Embalagem/personalização",
-    "descricao": "Fornecedora fará a personalização (adesivos nos equipamentos) sem custo, pelo histórico de parceria; só as anilhas de ferro ficam sem personalização",
-    "autor": "Erika Matos",
-    "data": "2026-11-27",
-    "link": "https://project.chinalinktrading.com/app/tasks/26267604"
-   }
-  ]
- },
- "26765213": {
+ "26931890": {
   "ganhoUSD": 0,
   "ganhoInicialUSD": 300,
-  "fonte": "comentário de Juan / Sabrina Rocha em 2026-10-14",
-  "autor": "Juan / Sabrina Rocha",
-  "data": "2026-10-14",
-  "texto": "Tem ganho no pedido mesmo? … Não tem ganho no pedido!!",
-  "link": "https://project.chinalinktrading.com/app/tasks/26642462",
+  "fonte": "comentário de Erika Matos em 2026-11-06",
+  "autor": "Erika Matos",
+  "data": "2026-11-06",
+  "texto": "Projeto seguirá sem ganho e de acordo com a PI abaixo.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26797670",
+  "calculo": "PI do fornecedor de 28/10: US$ 13.630 × simulação US$ 13.930 (100%) = US$ 300 de ganho. PI final de 06/11: US$ 13.930 = simulação, sem ganho.",
   "historico": [
    {
-    "data": "2026-09-16",
+    "data": "2026-10-28",
     "valor": 300,
-    "autor": "Bruna Zambao",
-    "texto": "Gift box: custo US$ 200, vendido por US$ 500; os US$ 300 ficam como budget caso o preço da caixa mude",
-    "link": "https://project.chinalinktrading.com/app/tasks/26642462"
+    "autor": "Erika Matos",
+    "texto": "Tem ganho de 300USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26797670"
    },
    {
-    "data": "2026-10-14",
+    "data": "2026-11-06",
     "valor": 0,
-    "autor": "Juan",
-    "texto": "Não tem ganho no pedido!!",
-    "link": "https://project.chinalinktrading.com/app/tasks/26642462"
+    "autor": "Erika Matos / Vitória Silvestre",
+    "texto": "Projeto seguirá sem ganho… só não vai ter o ganho de 300 USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26931890"
    }
   ],
   "colchao": {
    "valor": 300,
-   "motivo": "Budget da gift box (personalização) consumido; ganho não se confirmou na PI/simulação final",
-   "autor": "Juan",
-   "data": "2026-10-14",
-   "texto": "Não tem ganho no pedido!!",
-   "link": "https://project.chinalinktrading.com/app/tasks/26642462"
+   "motivo": "Na PI final (06/11) o fornecedor subiu a bicicleta EB8800 de US$ 590 para US$ 890 (+US$ 300); o ganho foi zerado",
+   "autor": "Erika Matos",
+   "data": "2026-11-06",
+   "texto": "Projeto seguirá sem ganho e de acordo com a PI abaixo. Sem mudanças na simulação.",
+   "link": "https://project.chinalinktrading.com/app/tasks/26797670"
   },
-  "nota": "Budget de US$ 300 da gift box consumido"
- },
- "26798671": {
-  "ganhoUSD": 12310,
-  "fonte": "handover do projeto de importação (Importação - P1 - PHISIOFIT)",
-  "autor": "Sabrina Rocha",
-  "data": "2026-12-01",
-  "texto": "Segue atualização. Ganho de 12.310,00.",
-  "link": "https://project.chinalinktrading.com/app/tasks/26595315",
-  "historico": [
-   {
-    "data": "2026-09-28",
-    "valor": 13110,
-    "autor": "handover do projeto de importação",
-    "texto": "S1 é fob Tianjin, corrigir simu e PO. Ganho de 13.110USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
-   },
-   {
-    "data": "2026-11-19",
-    "valor": null,
-    "autor": "Importação - P1 - PHISIOFIT (câmbio)",
-    "texto": "Antonio Rosa liberou um desconto ao cliente, retirando parte do nosso ganho (valor não informado)",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595249"
-   },
-   {
-    "data": "2026-11-30",
-    "valor": 12310,
-    "autor": "Antonio Rosa",
-    "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
-   },
-   {
-    "data": "2026-12-01",
-    "valor": 12310,
-    "autor": "Sabrina Rocha",
-    "texto": "Segue atualização. Ganho de 12.310,00.",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
-   }
-  ],
-  "nota": "30/11: Antonio Rosa repassou US$ 800 do ganho ao cliente (simulação atualizada); 01/12 Sabrina Rocha confirmou ganho de US$ 12.310",
-  "ganhoInicialUSD": 13110,
-  "colchao": {
-   "valor": 800,
-   "motivo": "Desconto cedido ao cliente pelo comercial (Antonio Rosa): US$ 800 do ganho repassados na simulação atualizada",
-   "autor": "Antonio Rosa",
-   "data": "2026-11-30",
-   "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
-   "link": "https://project.chinalinktrading.com/app/tasks/26595315"
-  }
- },
- "26867314": {
-  "ganhoUSD": 1867,
-  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
-  "autor": "Alan Castellano",
-  "data": "2026-09-29",
-  "texto": "Atenção, ganho realizado junto a HOLLY de $ 1,867 dólares",
-  "link": "https://project.chinalinktrading.com/app/tasks/26343625",
-  "historico": [
-   {
-    "data": "2026-09-29",
-    "valor": 1867,
-    "autor": "Alan Castellano",
-    "texto": "Ganho realizado junto a HOLLY de $ 1,867 (PI HY260929S1, US$ 2.592,80)",
-    "link": "https://project.chinalinktrading.com/app/tasks/26343625"
-   },
-   {
-    "data": "2026-10-08",
-    "valor": null,
-    "autor": "formulário de handover",
-    "texto": "Tem ganho? Não (formulário); a conversa da sourcing task prevalece",
-    "link": "https://project.chinalinktrading.com/app/tasks/26867314"
-   }
-  ],
-  "nota": "Ganho achado só na SOURCING TASK (Purchase/Projeto Fechado); o formulário de handover diz 'sem ganho'. Conferir o valor: a PI da Holly é de US$ 2.592,80"
+  "nota": "Ganho de US$ 300 abatido (fornecedor subiu o preço da bicicleta na PI final)"
  },
  "26912918": {
   "ganhoUSD": 0,
@@ -391,136 +174,332 @@
   },
   "nota": "03/12: ganho de US$ 3.410 todo consumido pela troca dos motores (US$ 3.190) e pela comissão do sourcing externo (US$ 360); perda final de US$ 140 para a China Link"
  },
- "26931890": {
-  "ganhoUSD": 0,
-  "ganhoInicialUSD": 300,
-  "fonte": "comentário de Erika Matos em 2026-11-06",
-  "autor": "Erika Matos",
-  "data": "2026-11-06",
-  "texto": "Projeto seguirá sem ganho e de acordo com a PI abaixo.",
-  "link": "https://project.chinalinktrading.com/app/tasks/26797670",
-  "calculo": "PI do fornecedor de 28/10: US$ 13.630 × simulação US$ 13.930 (100%) = US$ 300 de ganho. PI final de 06/11: US$ 13.930 = simulação, sem ganho.",
+ "26867314": {
+  "ganhoUSD": 1867,
+  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
+  "autor": "Alan Castellano",
+  "data": "2026-09-29",
+  "texto": "Atenção, ganho realizado junto a HOLLY de $ 1,867 dólares",
+  "link": "https://project.chinalinktrading.com/app/tasks/26343625",
   "historico": [
    {
-    "data": "2026-10-28",
-    "valor": 300,
-    "autor": "Erika Matos",
-    "texto": "Tem ganho de 300USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26797670"
+    "data": "2026-09-29",
+    "valor": 1867,
+    "autor": "Alan Castellano",
+    "texto": "Ganho realizado junto a HOLLY de $ 1,867 (PI HY260929S1, US$ 2.592,80)",
+    "link": "https://project.chinalinktrading.com/app/tasks/26343625"
    },
    {
-    "data": "2026-11-06",
+    "data": "2026-10-08",
+    "valor": null,
+    "autor": "formulário de handover",
+    "texto": "Tem ganho? Não (formulário); a conversa da sourcing task prevalece",
+    "link": "https://project.chinalinktrading.com/app/tasks/26867314"
+   }
+  ],
+  "nota": "Ganho achado só na SOURCING TASK (Purchase/Projeto Fechado); o formulário de handover diz 'sem ganho'. Conferir o valor: a PI da Holly é de US$ 2.592,80"
+ },
+ "26798671": {
+  "ganhoUSD": 12310,
+  "fonte": "handover do projeto de importação (Importação - P1 - PHISIOFIT)",
+  "autor": "Sabrina Rocha",
+  "data": "2026-12-01",
+  "texto": "Segue atualização. Ganho de 12.310,00.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26595315",
+  "historico": [
+   {
+    "data": "2026-09-28",
+    "valor": 13110,
+    "autor": "handover do projeto de importação",
+    "texto": "S1 é fob Tianjin, corrigir simu e PO. Ganho de 13.110USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+   },
+   {
+    "data": "2026-11-19",
+    "valor": null,
+    "autor": "Importação - P1 - PHISIOFIT (câmbio)",
+    "texto": "Antonio Rosa liberou um desconto ao cliente, retirando parte do nosso ganho (valor não informado)",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595249"
+   },
+   {
+    "data": "2026-11-30",
+    "valor": 12310,
+    "autor": "Antonio Rosa",
+    "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+   },
+   {
+    "data": "2026-12-01",
+    "valor": 12310,
+    "autor": "Sabrina Rocha",
+    "texto": "Segue atualização. Ganho de 12.310,00.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+   }
+  ],
+  "nota": "30/11: Antonio Rosa repassou US$ 800 do ganho ao cliente (simulação atualizada); 01/12 Sabrina Rocha confirmou ganho de US$ 12.310",
+  "ganhoInicialUSD": 13110,
+  "colchao": {
+   "valor": 800,
+   "motivo": "Desconto cedido ao cliente pelo comercial (Antonio Rosa): US$ 800 do ganho repassados na simulação atualizada",
+   "autor": "Antonio Rosa",
+   "data": "2026-11-30",
+   "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
+   "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+  }
+ },
+ "26765213": {
+  "ganhoUSD": 0,
+  "ganhoInicialUSD": 300,
+  "fonte": "comentário de Juan / Sabrina Rocha em 2026-10-14",
+  "autor": "Juan / Sabrina Rocha",
+  "data": "2026-10-14",
+  "texto": "Tem ganho no pedido mesmo? … Não tem ganho no pedido!!",
+  "link": "https://project.chinalinktrading.com/app/tasks/26642462",
+  "historico": [
+   {
+    "data": "2026-09-16",
+    "valor": 300,
+    "autor": "Bruna Zambao",
+    "texto": "Gift box: custo US$ 200, vendido por US$ 500; os US$ 300 ficam como budget caso o preço da caixa mude",
+    "link": "https://project.chinalinktrading.com/app/tasks/26642462"
+   },
+   {
+    "data": "2026-10-14",
     "valor": 0,
-    "autor": "Erika Matos / Vitória Silvestre",
-    "texto": "Projeto seguirá sem ganho… só não vai ter o ganho de 300 USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26931890"
+    "autor": "Juan",
+    "texto": "Não tem ganho no pedido!!",
+    "link": "https://project.chinalinktrading.com/app/tasks/26642462"
    }
   ],
   "colchao": {
    "valor": 300,
-   "motivo": "Na PI final (06/11) o fornecedor subiu a bicicleta EB8800 de US$ 590 para US$ 890 (+US$ 300); o ganho foi zerado",
-   "autor": "Erika Matos",
-   "data": "2026-11-06",
-   "texto": "Projeto seguirá sem ganho e de acordo com a PI abaixo. Sem mudanças na simulação.",
-   "link": "https://project.chinalinktrading.com/app/tasks/26797670"
+   "motivo": "Budget da gift box (personalização) consumido; ganho não se confirmou na PI/simulação final",
+   "autor": "Juan",
+   "data": "2026-10-14",
+   "texto": "Não tem ganho no pedido!!",
+   "link": "https://project.chinalinktrading.com/app/tasks/26642462"
   },
-  "nota": "Ganho de US$ 300 abatido (fornecedor subiu o preço da bicicleta na PI final)"
+  "nota": "Budget de US$ 300 da gift box consumido"
  },
- "26940821": {
-  "ganhoUSD": 858.36,
-  "fonte": "PI CLT × PI do fornecedor (arquivos)",
-  "autor": "Cálculo nos arquivos",
-  "data": "2026-11-09",
-  "texto": "Formulário: Tem ganho? Sim (sem valor). Valor calculado comparando a PI CLT enviada ao cliente com a PI do fornecedor.",
-  "link": "https://project.chinalinktrading.com/app/tasks/26940821",
-  "calculo": "PI CLT ao cliente US$ 23.113,16 (sem bank fee) − PI do fornecedor Haining Longtime 26A11NJR01 US$ 22.254,80 = US$ 858,36. A maior parte vem do painel ripado (US$ 2,10 ao cliente × US$ 1,63 do fornecedor, 4.000 pç).",
-  "nota": "Ganho calculado pelos arquivos (formulário sem valor)"
+ "26741932": {
+  "ganhoUSD": 135,
+  "fonte": "comentário de Jonathan Corrêa em 2026-09-10",
+  "autor": "Jonathan Corrêa",
+  "data": "2026-09-10",
+  "texto": "Foi 1% de ganho 135 dolares",
+  "link": "https://project.chinalinktrading.com/app/tasks/26741932",
+  "nota": "Ganho de 1% confirmado em US$ 135 na conversa"
  },
- "26987151": {
-  "ganhoUSD": 200,
-  "ganhoInicialUSD": 40,
-  "fonte": "comentário de Paulo Cesar em 2026-11-19",
-  "autor": "Paulo Cesar",
-  "data": "2026-11-19",
-  "texto": "Segue PI. Ganho: 200USD",
-  "link": "https://project.chinalinktrading.com/app/tasks/26613060",
+ "26657425": {
+  "ganhoUSD": 161,
+  "ganhoInicialUSD": 155.6,
+  "fonte": "comentário de Erika Matos em 2026-11-18",
+  "autor": "Erika Matos",
+  "data": "2026-11-18",
+  "texto": "Bom dia, retiraremos do ganho 50USD (personalização da Minolta). Alinhamos com o Antonio Rosa. Ganho ficou 161 USD",
+  "link": "https://project.chinalinktrading.com/app/tasks/26595441",
   "historico": [
    {
-    "data": "2026-11-09",
-    "valor": 40,
-    "autor": "Erika Matos / Antonio Rosa",
-    "texto": "Diferença de 40 USD, posso deixar de ganho? — pode sim",
-    "link": "https://project.chinalinktrading.com/app/tasks/26987151"
+    "data": "2026-08-24",
+    "valor": 155.6,
+    "autor": "Rhaissa Leite",
+    "texto": "Total de ganho: 155,6USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26657425"
    },
    {
-    "data": "2026-11-19",
-    "valor": 200,
-    "autor": "Paulo Cesar",
-    "texto": "PI atualizada (BRTW20261023CXN) após nova simulação de 17/11. Ganho: 200USD",
-    "link": "https://project.chinalinktrading.com/app/tasks/26613060"
-   }
-  ],
-  "nota": "Ganho subiu de US$ 40 para US$ 200 com a PI atualizada de 19/11 (SOURCING TASK › Purchase/Projeto Fechado). PI de 17 MB não foi baixada para conferência item a item"
- },
- "26994694": {
-  "ganhoUSD": 0,
-  "ganhoInicialUSD": 100,
-  "fonte": "PI do fornecedor × simulação (arquivos da task)",
-  "autor": "Paulo Cesar",
-  "data": "2026-11-16",
-  "texto": "Na simulação está por 4.019,85USD. Com minha PI negociada chegamos no valor de 4.033,85USD. Fica pendente uma diferença de 14USD para o cliente.",
-  "link": "https://project.chinalinktrading.com/app/tasks/26994694",
-  "calculo": "Irrigação: aspersor RL5100 negociado de US$ 3,00 para US$ 2,90 × 1.000 un = US$ 100 de ganho. Caixa de válvula 12\" estava a US$ 3,50 na simulação e o fornecedor cobra US$ 7,30 × 30 un = US$ 114 a mais. O ganho cobriu o erro e restam US$ 14 para o cliente (simulação final US$ 19.533,85).",
-  "historico": [
-   {
-    "data": "2026-11-16",
-    "valor": 100,
-    "autor": "Paulo Cesar",
-    "texto": "PI negociada: aspersor de US$ 3,00 para US$ 2,90 (1.000 un)",
-    "link": "https://project.chinalinktrading.com/app/tasks/26994694"
+    "data": "2026-08-26",
+    "valor": 211.03,
+    "autor": "Rhaissa Leite",
+    "texto": "Após correção com a fornecedora, o ganho atual é de 211,03",
+    "link": "https://project.chinalinktrading.com/app/tasks/26657425"
    },
    {
-    "data": "2026-11-16",
-    "valor": 0,
-    "autor": "Paulo Cesar",
-    "texto": "Ganho usado para cobrir o erro de cotação da caixa de válvula; diferença de US$ 14 fica para o cliente",
-    "link": "https://project.chinalinktrading.com/app/tasks/26994694"
+    "data": "2026-11-18",
+    "valor": 161,
+    "autor": "Erika Matos",
+    "texto": "Retiraremos do ganho 50USD (personalização da Minolta)… Ganho ficou 161 USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26595441"
    }
   ],
   "colchao": {
-   "valor": 100,
-   "motivo": "Erro de cotação: caixa de válvula 12\" a US$ 3,50 na simulação, fornecedor cobra US$ 7,30 (+US$ 114). O ganho do aspersor cobriu o erro",
-   "autor": "Paulo Cesar",
-   "data": "2026-11-16",
-   "texto": "Com minha PI negociada chegamos no valor de 4.033,85USD. Fica pendente uma diferença de 14USD para o cliente.",
-   "link": "https://project.chinalinktrading.com/app/tasks/26994694"
+   "valor": 50.03,
+   "motivo": "Personalização da Minolta paga com o ganho (alinhado com o comercial Antonio Rosa); ganho caiu de US$ 211,03 para US$ 161",
+   "autor": "Erika Matos",
+   "data": "2026-11-18",
+   "texto": "Bom dia, retiraremos do ganho 50USD (personalização da Minolta). Alinhamos com o Antonio Rosa. Ganho ficou 161 USD",
+   "link": "https://project.chinalinktrading.com/app/tasks/26595441"
   },
-  "nota": "Ganho de US$ 100 abatido por erro de cotação. Conferir escavadeira: PI US$ 14.500 (com caixa de madeira) × US$ 13.800 na simulação"
+  "nota": ""
  },
- "27081183": {
-  "temGanho": true,
-  "ganhoUSD": 130,
-  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
-  "autor": "planilha de ganhos",
-  "data": "2026-12-04",
-  "texto": "Ganho (US$) 130,00 na planilha",
-  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+ "26611823": {
+  "ganhoUSD": 635.6,
+  "ganhoInicialUSD": 655.42,
+  "fonte": "comentário de Erika Matos em 2026-10-22",
+  "autor": "Erika Matos",
+  "data": "2026-10-22",
+  "texto": "Bom dia ganho de 635,6USD",
+  "link": "https://project.chinalinktrading.com/app/tasks/26283114",
   "historico": [
    {
-    "data": "2026-12-04",
-    "valor": 130,
-    "autor": "planilha de ganhos",
-    "texto": "Ganho de produto · Heat Resistant Latex Rubber Thread · FILATEX VECHUKUNNEL PVT LTD",
-    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+    "data": "2026-08-18",
+    "valor": 655.42,
+    "autor": "Arthur Leite",
+    "texto": "Ganho de 655,42USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26611823"
+   },
+   {
+    "data": "2026-10-22",
+    "valor": 635.6,
+    "autor": "Erika Matos",
+    "texto": "ganho de 635,6USD (após PI atualizada em 30/09)",
+    "link": "https://project.chinalinktrading.com/app/tasks/26283114"
    }
   ],
-  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
-  "naoPreco": [],
-  "ganhoInicialUSD": 130
+  "colchao": {
+   "valor": 19.82,
+   "motivo": "PI do fornecedor atualizada após o handover; ganho recalculado",
+   "autor": "Erika Matos",
+   "data": "2026-10-22",
+   "texto": "Bom dia ganho de 635,6USD",
+   "link": "https://project.chinalinktrading.com/app/tasks/26283114"
+  },
+  "nota": "só PI do fornecedor em PDF nos comentários"
+ },
+ "26569847": {
+  "ganhoUSD": 0,
+  "ganhoInicialUSD": 680,
+  "fonte": "comentário de Sabrina Rocha em 2026-09-21",
+  "autor": "Sabrina Rocha",
+  "data": "2026-09-21",
+  "texto": "Vamos seguir sem ganho mesmo, pois o fornecedor mudou o valor por conta do incoterm.",
+  "link": "https://project.chinalinktrading.com/app/tasks/25837192",
+  "historico": [
+   {
+    "data": "2026-08-04",
+    "valor": 680,
+    "autor": "Erika Matos",
+    "texto": "Pedido com 680 USD de ganho e 30% de extra.",
+    "link": "https://project.chinalinktrading.com/app/tasks/25837192"
+   },
+   {
+    "data": "2026-09-21",
+    "valor": 0,
+    "autor": "Sabrina Rocha",
+    "texto": "Vamos seguir sem ganho… fornecedor mudou o valor por conta do incoterm.",
+    "link": "https://project.chinalinktrading.com/app/tasks/25837192"
+   }
+  ],
+  "colchao": {
+   "valor": 680,
+   "motivo": "Fornecedor mudou o preço por causa do incoterm",
+   "autor": "Sabrina Rocha",
+   "data": "2026-09-21",
+   "texto": "Vamos seguir sem ganho mesmo, pois o fornecedor mudou o valor por conta do incoterm.",
+   "link": "https://project.chinalinktrading.com/app/tasks/25837192"
+  },
+  "nota": ""
+ },
+ "26562821": {
+  "ganhoUSD": 838.55,
+  "fonte": "PI CLT × PI do fornecedor (arquivos)",
+  "autor": "Thiago Masaki",
+  "data": "2026-08-13",
+  "texto": "A diferença no valor se trata de um ganho de produto",
+  "link": "https://project.chinalinktrading.com/app/tasks/26562821",
+  "calculo": "PI CLT: 2.705 escoras × US$ 9,98 = US$ 26.995,90. PI do fornecedor (Guangzhou AJ, 11/08): 2.705 × US$ 9,67 = US$ 26.157,35. Ganho de produto = US$ 838,55 (US$ 0,31 por peça). As taxas locais FOB de US$ 1.640 da PI do fornecedor ficam fora da conta.",
+  "nota": "Ganho de produto calculado pelos arquivos"
+ },
+ "26536292": {
+  "ganhoUSD": 1122,
+  "fonte": "Simulação × PIs dos fornecedores (arquivos)",
+  "autor": "Jonathan Corrêa",
+  "data": "2026-08-04",
+  "texto": "Em anexo a PI dos 3 fornecedores da simulação, por favor atenção ao ganho de produto nas 3 PIs.",
+  "link": "https://project.chinalinktrading.com/app/tasks/26536292",
+  "calculo": "Iluminação (Jiang): simulação US$ 17.450,80 × PI US$ 17.047,00 = US$ 403,80. Sonofletores (Lingyin): 504 × (US$ 12,60 − 12,00) = US$ 302,40. Painel sanduíche (Hengshui): 630 m × (US$ 12,66 − 12,00) = US$ 415,80. Total US$ 1.122,00.",
+  "nota": "Ganho calculado pelos arquivos. A PI do painel ainda está com 876 m² (simulação 630) e o projeto foi pausado em 05/08: confirmar"
+ },
+ "26508924": {
+  "ganhoUSD": 0,
+  "ganhoInicialUSD": 956.43,
+  "fonte": "comentário de Nívia em 2026-11-04",
+  "autor": "Nívia",
+  "data": "2026-11-04",
+  "texto": "Segue em anexo simulação atualizada SEM GANHO!",
+  "link": "https://project.chinalinktrading.com/app/tasks/26265064",
+  "historico": [
+   {
+    "data": "2026-07-21",
+    "valor": 956.43,
+    "autor": "formulário",
+    "texto": "$956,43",
+    "link": "https://project.chinalinktrading.com/app/tasks/26508924"
+   },
+   {
+    "data": "2026-11-04",
+    "valor": 0,
+    "autor": "Nívia",
+    "texto": "simulação atualizada SEM GANHO!",
+    "link": "https://project.chinalinktrading.com/app/tasks/26265064"
+   }
+  ],
+  "colchao": {
+   "valor": 956.43,
+   "motivo": "Ganho retirado na simulação atualizada (motivo não descrito na task)",
+   "autor": "Nívia",
+   "data": "2026-11-04",
+   "texto": "Segue em anexo simulação atualizada SEM GANHO!",
+   "link": "https://project.chinalinktrading.com/app/tasks/26265064"
+  },
+  "nota": ""
+ },
+ "26475342": {
+  "temGanho": false,
+  "ganhoUSD": 0.0,
+  "fonte": "comentário de Handover do projeto de importação (Erika) em 2026-07-20",
+  "autor": "Handover do projeto de importação (Erika)",
+  "data": "2026-07-20",
+  "texto": "Ganho no pedido: $ 0.0",
+  "link": "https://project.chinalinktrading.com/app/tasks/26436481",
+  "historico": [
+   {
+    "data": "2026-07-13",
+    "valor": null,
+    "autor": "formulário",
+    "texto": "Tem ganho? Sim (sem valor)",
+    "link": "https://project.chinalinktrading.com/app/tasks/26475342"
+   },
+   {
+    "data": "2026-07-18",
+    "valor": null,
+    "autor": "Sally Sepulveda",
+    "texto": "Não temos a simulação, seria como o do cliente peletize.",
+    "link": "https://project.chinalinktrading.com/app/tasks/26475342"
+   },
+   {
+    "data": "2026-07-20",
+    "valor": 0,
+    "autor": "Erika (handover Importação - P1 - GTI)",
+    "texto": "Ganho no pedido: $ 0.0",
+    "link": "https://project.chinalinktrading.com/app/tasks/26436481"
+   }
+  ],
+  "nota": "Formulário marcava ganho sem valor; o handover do projeto de importação (20/07) registra 'Ganho no pedido: $ 0.0' — tratado como sem ganho"
+ },
+ "26764872": {
+  "naoPreco": [
+   {
+    "tipo": "Embalagem/personalização",
+    "descricao": "Fornecedora fará a personalização (adesivos nos equipamentos) sem custo, pelo histórico de parceria; só as anilhas de ferro ficam sem personalização",
+    "autor": "Erika Matos",
+    "data": "2026-11-27",
+    "link": "https://project.chinalinktrading.com/app/tasks/26267604"
+   }
+  ]
  },
  "27087772": {
   "temGanho": true,
-  "ganhoUSD": 600,
+  "ganhoUSD": 600.0,
   "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
   "autor": "planilha de ganhos",
   "data": "2026-12-02",
@@ -536,7 +515,7 @@
    },
    {
     "data": "2026-12-02",
-    "valor": 600,
+    "valor": 600.0,
     "autor": "planilha de ganhos",
     "texto": "Ganho de produto · PROTETOR DPS · WENZHOU CHANGSONG ELECTRIC CO., LTD.",
     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
@@ -544,7 +523,7 @@
   ],
   "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
   "naoPreco": [],
-  "ganhoInicialUSD": 600
+  "ganhoInicialUSD": 600.0
  },
  "27093092": {
   "temGanho": true,
@@ -581,30 +560,31 @@
    }
   ]
  },
- "27099620": {
+ "27081183": {
   "temGanho": true,
-  "ganhoUSD": 130,
-  "ganhoInicialUSD": 130,
+  "ganhoUSD": 130.0,
   "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
   "autor": "planilha de ganhos",
   "data": "2026-12-04",
   "texto": "Ganho (US$) 130,00 na planilha",
   "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
-  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
   "historico": [
    {
     "data": "2026-12-04",
-    "valor": 130,
+    "valor": 130.0,
     "autor": "planilha de ganhos",
     "texto": "Ganho de produto · Heat Resistant Latex Rubber Thread · FILATEX VECHUKUNNEL PVT LTD",
     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
    }
-  ]
+  ],
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "naoPreco": [],
+  "ganhoInicialUSD": 130.0
  },
  "27099621": {
   "temGanho": true,
-  "ganhoUSD": 0,
-  "ganhoInicialUSD": 570,
+  "ganhoUSD": 0.0,
+  "ganhoInicialUSD": 570.0,
   "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
   "autor": "planilha de ganhos",
   "data": "2026-12-04",
@@ -614,19 +594,59 @@
   "historico": [
    {
     "data": "2026-12-04",
-    "valor": 570,
+    "valor": 570.0,
     "autor": "planilha de ganhos",
     "texto": "Ganho de produto · CARREGADOR E BATERIA · Shenzhen Cowon Technology Limited · Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
    }
   ],
   "colchao": {
-   "valor": 570,
+   "valor": 570.0,
    "motivo": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
    "autor": "planilha de ganhos",
    "data": "2026-12-04",
    "texto": "Ganho total abatido. Fornecedor passou um valor diferente do cotado inicialmente.",
    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
   }
+ },
+ "27099620": {
+  "temGanho": true,
+  "ganhoUSD": 130.0,
+  "ganhoInicialUSD": 130.0,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-04",
+  "texto": "Ganho (US$) 130,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "historico": [
+   {
+    "data": "2026-12-04",
+    "valor": 130.0,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · Heat Resistant Latex Rubber Thread · FILATEX VECHUKUNNEL PVT LTD",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ]
+ },
+ "27107895": {
+  "temGanho": true,
+  "ganhoUSD": 1764,
+  "fonte": "SOURCING TASK › Purchase/Projeto Fechado (comentário)",
+  "autor": "Paulo Cesar",
+  "data": "2026-11-26",
+  "texto": "Segue PI em anexo. Ganho: 1764USD",
+  "link": "https://project.chinalinktrading.com/app/tasks/26761247",
+  "historico": [
+   {
+    "data": "2026-11-26",
+    "valor": 1764,
+    "autor": "Paulo Cesar",
+    "texto": "Segue PI em anexo. Ganho: 1764USD",
+    "link": "https://project.chinalinktrading.com/app/tasks/26761247"
+   }
+  ],
+  "nota": "Ganho de US$ 1.764 registrado na SOURCING TASK › Purchase/Projeto Fechado (26/11, Paulo Cesar), antes da regra das planilhas; Handover - Delivery aberto em 08/12 (formulário diz Tem ganho? Não — a sourcing task prevalece)",
+  "naoPreco": []
  }
 }
