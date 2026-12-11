@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 08:58",
+ "atualizado": "2026-12-11 13:58",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -12,7 +12,7 @@
    "comercial": "Thadeu Friederichs",
    "data": "2026-12-10",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "16",
    "qtdFornecedores": "1",
    "operacao": "Direto",
@@ -92,7 +92,7 @@
    "comercial": "Alana",
    "data": "2026-12-09",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "1",
    "qtdFornecedores": "1",
    "operacao": "Compra e Venda",
@@ -295,7 +295,7 @@
    "comercial": "Gabriel Souza",
    "data": "2026-12-08",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "1",
    "qtdFornecedores": "",
    "operacao": "Direto",
@@ -4293,7 +4293,7 @@
    "comercial": "Fernando Alves",
    "data": "2026-09-18",
    "mes": "2026-09",
-   "concluida": false,
+   "concluida": true,
    "pedido": "5",
    "qtdFornecedores": "8",
    "operacao": "Direto",
@@ -6833,7 +6833,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "sem anexos nos comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -6843,7 +6843,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-11"
   },
   {
    "id": 26574272,
@@ -6871,7 +6872,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "sem anexos nos comentários",
    "seg": "Autopeças / Motos",
    "tipo": "—",
    "ganhoFonte": "",
@@ -6881,7 +6882,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-11"
   },
   {
    "id": 26569847,
@@ -6910,7 +6912,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26569844",
    "fornecedores": [],
-   "nota": "",
+   "nota": "sem anexos nos comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "comentário de Sabrina Rocha em 2026-09-21",
@@ -6951,7 +6953,8 @@
    "fornCliente": false,
    "status": "consumido",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-11"
   },
   {
    "id": 26569204,
