@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 08:37",
+ "atualizado": "2026-12-11 13:59",
  "fonte": "cópia do quadro editável no Claude (https://claude.ai/artifact/8WtkfUXKVZeWmiCKxPGx79)",
  "cards": {
   "24966794": {
@@ -196,7 +196,7 @@
    "desde": "2026-12-02",
    "lead": "513945",
    "link": "https://project.chinalinktrading.com/app/tasks/26615173",
-   "motivoAtrasoPI": "Fornecedor subiu os preços em 04/12 e a PI ainda não veio. O arquivo de 02/12 é a planilha de fechamento do pedido (itens aprovados/pendentes), não a simulação de custos. Atualização 10/12: fornecedor deu o desconto mas aumentou as quantidades (09/12); aguardando o cliente aceitar e validar as fotos reais. Atualização 10/12 (tarde): cliente vetou o fabricante XHGEC (marcação nas peças, histórico de qualidade); sourcing consultando o fornecedor e pode ser preciso fábrica alternativa (marcas aceitas: HPAD, HZ, YCT, Turbo, Aili). Atualização 10/12 (13:31): fornecedor confirmou que só fabrica essas peças com a marca XHGEC; sourcing iniciou a busca de novos fornecedores (marcas pré-aprovadas HPAD, HZ, YCT, Turbo, Aili e FHND). Atualização 10/12 (15:28): cliente indicou 3 referências de fornecedores (ex.: HPAD – Ningbo REFUE, com orçamento antigo) para o sourcing recotar.",
+   "motivoAtrasoPI": "Fornecedor subiu os preços em 04/12 e a PI ainda não veio. O arquivo de 02/12 é a planilha de fechamento do pedido (itens aprovados/pendentes), não a simulação de custos. Atualização 10/12: fornecedor deu o desconto mas aumentou as quantidades (09/12); aguardando o cliente aceitar e validar as fotos reais. Atualização 10/12 (tarde): cliente vetou o fabricante XHGEC (marcação nas peças, histórico de qualidade); sourcing consultando o fornecedor e pode ser preciso fábrica alternativa (marcas aceitas: HPAD, HZ, YCT, Turbo, Aili). Atualização 10/12 (13:31): fornecedor confirmou que só fabrica essas peças com a marca XHGEC; sourcing iniciou a busca de novos fornecedores (marcas pré-aprovadas HPAD, HZ, YCT, Turbo, Aili e FHND). Atualização 10/12 (15:28): cliente indicou 3 referências de fornecedores (ex.: HPAD – Ningbo REFUE, com orçamento antigo) para o sourcing recotar. Atualização 11/12 (10:27): cliente mandou mais 5 fabricantes para cotar (Aili, HZ, Yong Feng, Ningbo Lingfeng e outro); PI segue pendente de recotação.",
    "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Só a planilha de fechamento do pedido foi anexada (02/12); cobrado 'Anexar simulação final' em 23/11.",
    "motivoEm": "2026-12-09 16:10",
    "nota": "Arquivo de 02/12 é a planilha de fechamento do pedido (itens aprovados), não a simulação de custos.",
@@ -373,7 +373,7 @@
    "desde": "2026-12-08",
    "lead": "538841",
    "link": "https://project.chinalinktrading.com/app/tasks/26898689",
-   "motivoAtrasoPI": "Levantado nos comentários da task em 11/12 (confirmar): PI depende da confirmação das cores escolhidas pelo cliente, pedida ao comercial em 09/12 e cobrada de novo em 10/12, sem retorno até agora.",
+   "motivoAtrasoPI": "Levantado nos comentários da task em 11/12 (confirmar): PI depende da confirmação das cores escolhidas pelo cliente, pedida ao comercial em 09/12 e cobrada de novo em 10/12, sem retorno até agora. Atualização 11/12 (09:54): comercial enviou as cores e quantidades (sereia roxo/rosa/verde, P e M); falta pedir a PI ao fornecedor.",
    "nota": "",
    "ordem": 4,
    "origem": "slack #sourcing-geral",
@@ -498,7 +498,7 @@
    "desde": "2026-11-19",
    "lead": "549265",
    "link": "https://project.chinalinktrading.com/app/tasks/26958278",
-   "motivoAtrasoPI": "PI aguardando a definição de cores pelo cliente (situação em 09/12). Atualização 10/12: cores e quantidades definidas pelo cliente em 09/12 à noite; falta pedir a PI ao fabricante.",
+   "motivoAtrasoPI": "PI aguardando a definição de cores pelo cliente (situação em 09/12). Atualização 10/12: cores e quantidades definidas pelo cliente em 09/12 à noite; falta pedir a PI ao fabricante. Atualização 11/12: a relação do cliente soma 115 peças, mas o container comporta 105; quantidade precisa ser ajustada antes da PI. Atualização 11/12 (11:09): sourcing pediu ao comercial que o cliente reduza o modelo 1000W (sem mexer na TANK, que já tem exceção de 25 pcs) e reenvie as cores; aguardando.",
    "motivoEm": "2026-12-09 16:10",
    "nota": "",
    "ordem": 2,
@@ -537,7 +537,7 @@
    "desde": "2026-12-01",
    "lead": "335190",
    "link": "https://project.chinalinktrading.com/app/tasks/26972446",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo. Atualização 11/12 (manhã): fornecedor só passou conta PayPal; sourcing pediu QR de pagamento e aguarda. Atualização 11/12 (09:32): link de pagamento (XTransfer) emitido ao comercial; simulação final segue sem anexo.",
    "nota": "",
    "ordem": 13,
    "origem": "slack #sourcing-geral",
