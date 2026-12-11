@@ -82,6 +82,7 @@
   .mini{font-family:var(--body);font-size:11px;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--text);border-radius:6px;padding:3px 7px;cursor:pointer}
   .mini.go{background:var(--brand);border-color:var(--brand);color:#fff}
   .mini.del{color:var(--red)}
+  select.mini{padding:3px 4px;background:var(--card)}
   .edit textarea{width:100%;min-height:56px;border:1px solid var(--line);border-radius:6px;padding:6px;background:var(--card);color:var(--text);resize:vertical}
   .empty{font-size:12px;color:var(--muted);text-align:center;padding:14px 6px;border:1px dashed var(--line);border-radius:8px}
   dialog{border:none;border-radius:12px;padding:0;background:var(--card);color:var(--text);width:min(460px,calc(100vw - 32px))}
@@ -113,7 +114,7 @@
 
 <main class="g">
   <div class="status" id="status" role="status">Carregando projetos…</div>
-  <p class="regra">Prazo da PI: <b>2 dias úteis</b> contados da data em que o comercial anexou a simulação final na sourcing task (sem sábados, domingos e feriados nacionais). Passou do prazo sem PI, o projeto vai sozinho para <b>Atrasados</b>. A simulação final também tem 2 dias úteis a partir do fechamento no #sourcing-geral. Todo atraso pede o <b>motivo</b>, que fica no pé do cartão.</p>
+  <p class="regra">Prazo da PI: <b>2 dias úteis</b> contados da data em que o comercial anexou a simulação final na sourcing task (sem sábados, domingos e feriados nacionais). Passou do prazo sem PI, o projeto vai sozinho para <b>Atrasados</b>. A simulação final também tem 2 dias úteis a partir do fechamento no #sourcing-geral. Todo atraso pede o <b>motivo</b>, que fica no pé do cartão; o motivo da demora da PI vem com um <b>novo prazo</b>. Arraste os cartões ou use “Mover para…”.</p>
   <div class="board" id="board">
     <section class="lane" data-col="simulacao" aria-label="Pendente simulação final">
       <h2>Pendente simulação final <span class="n" id="n-simulacao">0</span></h2>
@@ -127,7 +128,7 @@
     </section>
     <section class="lane" data-col="atrasado" aria-label="Atrasados">
       <h2>Atrasados <span class="n" id="n-atrasado">0</span></h2>
-      <div class="hint">Passou de 2 dias úteis sem PI. Entra aqui automaticamente. Informe o motivo do atraso no fim do cartão.</div>
+      <div class="hint">Passou do prazo sem PI (entra sozinho) ou foi movido para cá. Com motivo e novo prazo, o cartão volta para Aguardando PI.</div>
       <div class="list" id="l-atrasado"></div>
     </section>
     <section class="lane" data-col="finalizado" aria-label="Finalizados">
@@ -137,6 +138,18 @@
     </section>
   </div>
 </main>
+
+<dialog id="dlgPrazo">
+  <form class="dlg" id="formPrazo" method="dialog">
+    <h3 id="p-tit">Motivo e novo prazo da PI</h3>
+    <div style="font-weight:700" id="p-cli"></div>
+    <div style="font-size:12px;color:var(--muted)" id="p-atual"></div>
+    <label>Motivo da demora para pegar a PI<textarea id="p-mot" rows="3" required placeholder="Ex.: fornecedor revisando preço do item 3; cliente definindo cores"></textarea></label>
+    <label id="w-data">Novo prazo da PI<input id="p-data" type="date"></label>
+    <div style="font-size:11px;color:var(--muted)">Todo motivo de demora da PI ajusta o prazo. O cartão volta para Aguardando PI até a nova data; o prazo original fica guardado no cartão.</div>
+    <div class="row"><button class="btn ghost" type="button" id="p-canc">Cancelar</button><button class="btn primary" type="submit" id="p-ok">Salvar e ajustar prazo</button></div>
+  </form>
+</dialog>
 
 <dialog id="dlg">
   <form class="dlg" id="form" method="dialog">
@@ -186,13 +199,12 @@ function raia(v){
 
 function render(){
   const ta=editando&&document.getElementById("nota-"+editando); rascunho=ta?ta.value:null;
-  const tm=editMotivo&&document.getElementById("mot-"+editMotivo); rascMotivo=tm?tm.value:null;
   const q=filtro.trim().toLowerCase(), cont={simulacao:0,pi:0,atrasado:0,finalizado:0};
   for(const v of Object.values(cards)) cont[raia(v)]++;
   for(const c of LANES){
     const list=$("l-"+c); list.replaceChildren();
     const itens=Object.entries(cards).filter(([,v])=>raia(v)===c)
-      .filter(([,v])=>!q||[v.cliente,v.produto,v.comercial,v.nota,v.px,v.motivoAtraso].join(" ").toLowerCase().includes(q))
+      .filter(([,v])=>!q||[v.cliente,v.produto,v.comercial,v.nota,v.px,v.motivoAtrasoPI,v.motivoAtrasoSim].join(" ").toLowerCase().includes(q))
       .sort((a,b)=>c==="atrasado"||c==="pi"?String(prazoDe(a[1])).localeCompare(String(prazoDe(b[1]))):c==="finalizado"?String(b[1].piEm||b[1].desde||"").localeCompare(String(a[1].piEm||a[1].desde||"")):(a[1].ordem??0)-(b[1].ordem??0));
     $("n-"+c).textContent=cont[c];
     if(!itens.length) list.append(el("div","empty",q?"Nada encontrado nesta etapa":c==="atrasado"?"Nenhuma PI atrasada":"Nenhum projeto aqui"));
@@ -212,18 +224,20 @@ function cardEl(id,v,lane){
   const d=el("div","datas"), linha=(r,t)=>{const s=el("span");s.append(el("b",null,r+" "),document.createTextNode(t));d.append(s);};
   if(v.dataVenda) linha("Fechado:",dataBR(v.dataVenda));
   if(v.simulacaoEm) linha("Simulação final:",horaBR(v.simulacaoEm)+(v.simArquivo?" · "+v.simArquivo:""));
-  const p=prazoDe(v);
+  const p=prazoDe(v), ajust=(v.prazoAjustes||[]).length>0;
+  const txtPrazo=p?dataBR(p)+(ajust&&v.prazoOriginal&&v.prazoOriginal!==p?` (ajustado · original ${dataBR(v.prazoOriginal)})`:""):"";
   if(lane==="pi"||lane==="atrasado"){
-    if(p) linha("Prazo da PI:",dataBR(p));
-    const dias=uteisEntre(v.simulacaoEm,hoje());
-    const ch=el("span","chip "+(lane==="atrasado"?"late":"pi"),lane==="atrasado"?`${Math.max(0,uteisEntre(p,hoje()))} dia(s) útil(eis) de atraso`:dias>=SLA?"vence hoje":`${SLA-dias} dia(s) útil(eis) para o prazo`);
+    if(p) linha("Prazo da PI:",txtPrazo);
+    const falta=uteisEntre(hoje(),p);
+    const ch=el("span","chip "+(lane==="atrasado"?"late":"pi"),lane==="atrasado"?(v.coluna==="atrasado"&&!(p&&hoje()>p)?"marcado como atrasado":`${Math.max(0,uteisEntre(p,hoje()))} dia(s) útil(eis) de atraso`):(!p||hoje()===p?"vence hoje":`${falta} dia(s) útil(eis) para o prazo`));
     d.append(ch);
   }
   if(lane==="simulacao"&&v.dataVenda){const n=uteisEntre(v.dataVenda,hoje()); d.append(el("span","chip "+(n>SLA?"late":"sim"),n>SLA?`${n} dias úteis sem simulação · atrasado`:`${n} dia(s) útil(eis) sem simulação`));}
   if(lane!=="simulacao"&&atrasoSim(v)) d.append(el("span","chip late",`simulação chegou com ${uteisEntre(v.dataVenda,v.simulacaoEm)} dias úteis (atraso)`));
   if(lane==="finalizado"&&v.piEm){
     linha("PI entregue:",horaBR(v.piEm)+(v.piArquivo?" · "+v.piArquivo:""));
-    if(v.simulacaoEm){const n=uteisEntre(v.simulacaoEm,v.piEm), ok=p?v.piEm.slice(0,10)<=p:n<=SLA; d.append(el("span","chip "+(ok?"fn":"late"),`${n} dia(s) útil(eis) · ${ok?"no prazo":"fora do prazo"}`));}
+    if(p) linha("Prazo da PI:",txtPrazo);
+    if(v.simulacaoEm){const n=uteisEntre(v.simulacaoEm,v.piEm), ok=p?v.piEm.slice(0,10)<=p:n<=SLA; d.append(el("span","chip "+(ok?"fn":"late"),`${n} dia(s) útil(eis) · ${ok?(ajust?"no prazo ajustado":"no prazo"):"fora do prazo"}`));}
   }
   if(d.childNodes.length) c.append(d);
   if(editando===id){
@@ -233,62 +247,70 @@ function cardEl(id,v,lane){
     x.onclick=()=>{editando=null;render();};
     a.append(s,x); w.append(t,a); c.append(w); setTimeout(()=>t.focus(),0);
   } else if(v.nota) c.append(el("div","nota",v.nota));
-  // motivo do atraso, no pé do cartão
-  const motivos=[]; if(atrasoSim(v)) motivos.push(["motivoAtrasoSim","Motivo do atraso na simulação"]); if(atrasoPI(v,lane)) motivos.push(["motivoAtrasoPI","Motivo do atraso da PI"]);
-  for(const [campo,rot] of motivos){
-    const chave=id+":"+campo;
-    const val=v[campo]||(campo==="motivoAtrasoPI"?v.motivoAtraso:"")||"";
+  if(podeEscrever&&editando!==id&&!String(editando||"").startsWith(id+":")){
+    const a=el("div","acts"), b=(txt,cls,fn)=>{const x=el("button","mini"+(cls?" "+cls:""),txt);x.type="button";x.onclick=fn;a.append(x);};
+    // mover para qualquer etapa (funciona também no celular, sem arrastar)
+    const sel=el("select","mini"); sel.setAttribute("aria-label","Mover para");
+    sel.append(new Option("Mover para…",""));
+    for(const l of LANES) if(l!==lane) sel.append(new Option(NOMES[l],l));
+    sel.onchange=()=>{const alvo=sel.value; sel.value=""; if(alvo) pedirMover(id,alvo);};
+    a.append(sel);
+    if(lane==="simulacao") b("Simulação anexada →","go",()=>pedirMover(id,"pi"));
+    if(lane==="pi"||lane==="atrasado") b("PI entregue →","go",()=>pedirMover(id,"finalizado"));
+    if(lane==="pi"||lane==="atrasado") b(lane==="atrasado"?"Informar motivo e novo prazo":"Ajustar prazo (com motivo)",lane==="atrasado"?"go":"",()=>abrirPrazo(id,"pi"));
+    b(v.nota?"Editar nota":"Nota","",()=>{editando=id;render();});
+    const del=el("button","mini del",confirmar===id?"Confirmar remoção":"Remover");del.type="button";
+    del.onclick=()=>{if(confirmar===id){confirmar=null;remover(id);}else{confirmar=id;render();setTimeout(()=>{if(confirmar===id){confirmar=null;render();}},4000);}};
+    a.append(del); c.append(a);
+  }
+  // motivo do atraso, sempre no pé do cartão
+  if(atrasoSim(v)){
+    const campo="motivoAtrasoSim", rot="Motivo do atraso na simulação", chave=id+":"+campo, val=v[campo]||"";
     if(editando===chave){
-      const w=el("div","edit"); const t=document.createElement("textarea"); t.id="nota-"+chave; t.value=rascunho!=null?rascunho:val; t.setAttribute("aria-label",rot); t.placeholder="Ex.: comercial aguardando o cliente aprovar cores";
+      const w=el("div","edit"); const t=document.createElement("textarea"); t.id="nota-"+chave; t.value=rascunho!=null?rascunho:val; t.setAttribute("aria-label",rot); t.placeholder="Ex.: comercial aguardando o cliente aprovar a simulação";
       const a=el("div","acts"); const s=el("button","mini go","Salvar motivo"); const x=el("button","mini","Cancelar"); s.type=x.type="button";
       s.onclick=()=>{editando=null; salvar(id,{[campo]:t.value.trim()});};
       x.onclick=()=>{editando=null;render();};
       a.append(s,x); w.append(el("div","prod",rot),t,a); c.append(w); setTimeout(()=>t.focus(),0);
     } else {
       const box=el("div","motivo"+(val?"":" vazio"));
-      if(val){ box.append(el("b",null,rot)); box.append(document.createTextNode(val)); }
-      else box.textContent="⚠ "+rot+" não informado";
-      if(podeEscrever){ const b=el("button","mini",val?"Editar motivo":"Informar motivo"); b.type="button"; b.style.marginTop="4px"; b.onclick=()=>{editando=chave;render();}; box.append(document.createElement("br"),b); }
+      if(val){ box.append(el("b",null,rot)); box.append(document.createTextNode(val)); } else box.textContent="⚠ "+rot+" não informado";
+      if(podeEscrever){ const bt=el("button","mini",val?"Editar motivo":"Informar motivo"); bt.type="button"; bt.style.marginTop="4px"; bt.onclick=()=>{editando=chave;render();}; box.append(document.createElement("br"),bt); }
       c.append(box);
     }
   }
-  if(podeEscrever&&editando!==id&&!String(editando||"").startsWith(id+":")){
-    const a=el("div","acts"), b=(txt,cls,fn)=>{const x=el("button","mini"+(cls?" "+cls:""),txt);x.type="button";x.onclick=fn;a.append(x);};
-    if(lane==="simulacao") b("Simulação anexada →","go",()=>mover(id,"pi"));
-    if(lane==="pi"||lane==="atrasado"){ b("← Pendente simulação","",()=>mover(id,"simulacao")); b("PI entregue →","go",()=>mover(id,"finalizado")); }
-    if(lane==="finalizado") b("← Aguardando PI","",()=>mover(id,"pi"));
-    b(v.nota?"Editar nota":"Nota","",()=>{editando=id;render();});
-    const del=el("button","mini del",confirmar===id?"Confirmar remoção":"Remover");del.type="button";
-    del.onclick=()=>{if(confirmar===id){confirmar=null;remover(id);}else{confirmar=id;render();setTimeout(()=>{if(confirmar===id){confirmar=null;render();}},4000);}};
-    a.append(del); c.append(a);
-  }
-  // motivo do atraso: sempre no fim do cartão atrasado
-  if(lane==="atrasado"||v.motivoAtraso){
-    const mo=el("div","motivo"+(lane==="atrasado"&&!v.motivoAtraso?" falta":"")); mo.append(el("b",null,"Motivo do atraso"));
-    if(editMotivo===id){
-      const t=document.createElement("textarea"); t.id="mot-"+id; t.value=rascMotivo!=null?rascMotivo:(v.motivoAtraso||""); t.setAttribute("aria-label","Motivo do atraso"); t.placeholder="Ex.: fornecedor ainda não enviou a PI; cliente definindo cores…";
-      const a=el("div","acts"); const s=el("button","mini go","Salvar motivo"); const x=el("button","mini","Cancelar"); s.type=x.type="button";
-      s.onclick=()=>{const txt=t.value.trim(); editMotivo=null; salvar(id,{motivoAtraso:txt,motivoEm:agoraSP()});};
-      x.onclick=()=>{editMotivo=null;render();};
-      a.append(s,x); mo.append(t,a); setTimeout(()=>t.focus(),0);
-    } else {
-      mo.append(el("span","txt",v.motivoAtraso||"Motivo não informado"));
-      if(v.motivoEm) mo.append(el("span",null,"atualizado "+horaBR(v.motivoEm)));
-      if(podeEscrever){const b=el("button","mini",v.motivoAtraso?"Editar motivo":"Informar motivo");b.type="button";b.style.alignSelf="flex-start";b.onclick=()=>{editMotivo=id;render();};mo.append(b);}
-    }
-    c.append(mo);
+  if(atrasoPI(v,lane)||ajust){
+    const val=v.motivoAtrasoPI||v.motivoAtraso||"", rot=ajust&&lane!=="atrasado"?"Prazo da PI ajustado · motivo":"Motivo do atraso da PI";
+    const box=el("div","motivo"+(val?"":" vazio"));
+    if(val){ box.append(el("b",null,rot)); box.append(document.createTextNode(val)); } else box.textContent="⚠ "+rot+" não informado";
+    if(ajust){ const h=el("div","prod"); h.textContent="Ajustes de prazo: "+v.prazoAjustes.map(x=>`${dataBR(x.de)} → ${dataBR(x.para)} em ${horaBR(x.em)}`).join(" · "); box.append(h); }
+    if(podeEscrever&&lane!=="finalizado"){ const bt=el("button","mini",val?"Novo motivo / ajustar prazo":"Informar motivo e novo prazo"); bt.type="button"; bt.style.marginTop="4px"; bt.onclick=()=>abrirPrazo(id,"pi"); box.append(document.createElement("br"),bt); }
+    else if(podeEscrever){ const bt=el("button","mini",val?"Editar motivo":"Informar motivo"); bt.type="button"; bt.style.marginTop="4px"; bt.onclick=()=>abrirPrazo(id,"finalizado"); box.append(document.createElement("br"),bt); }
+    c.append(box);
   }
   c.addEventListener("dragstart",e=>{e.dataTransfer.setData("text/plain",id);e.dataTransfer.effectAllowed="move";c.classList.add("dragging");});
   c.addEventListener("dragend",()=>c.classList.remove("dragging"));
   return c;
 }
 
-// mudança de etapa: grava as datas que a regra de prazo usa
+// ---- regra de negócio ao mover (arrastando, pelo "Mover para…" ou pelos botões) ----
+// → Pendente simulação: limpa simulação, prazo e PI.
+// → Aguardando PI: simulação anexada agora (se ainda não tinha) e prazo = +2 dias úteis.
+//   Se o prazo já venceu, o cartão só sai de Atrasados com motivo + novo prazo (a data é ajustada).
+// → Atrasados: marca o atraso e pede o motivo.
+// → Finalizados: PI entregue agora (se ainda não tinha).
+function pedirMover(id,col){
+  const v=cards[id]; if(!v||raia(v)===col) return;
+  if(col==="atrasado") return abrirPrazo(id,"atrasado");
+  if(col==="pi"){ const p=v.simulacaoEm?prazoDe(v):null; if(p&&hoje()>p) return abrirPrazo(id,"pi"); }
+  mover(id,col);
+}
 function patchPara(v,col){
   const agora=agoraSP(), p={desde:hoje()};
-  if(col==="simulacao"){ p.coluna="simulacao"; p.simulacaoEm=null; p.prazo=null; p.piEm=null; }
-  else if(col==="pi"||col==="atrasado"){ p.coluna="pi"; p.piEm=null; if(!v.simulacaoEm){p.simulacaoEm=agora; p.prazo=somaUteis(agora,SLA);} else if(!v.prazo) p.prazo=somaUteis(v.simulacaoEm,SLA); }
-  else { p.coluna="finalizado"; if(!v.piEm) p.piEm=agora; if(!v.simulacaoEm) p.simulacaoEm=null; }
+  if(col==="simulacao"){ p.coluna="simulacao"; p.simulacaoEm=null; p.simArquivo=null; p.prazo=null; p.prazoOriginal=null; p.prazoAjustes=null; p.piEm=null; }
+  else if(col==="pi"){ p.coluna="pi"; p.piEm=null; if(!v.simulacaoEm){p.simulacaoEm=agora; p.prazo=somaUteis(agora,SLA);} else if(!v.prazo) p.prazo=somaUteis(v.simulacaoEm,SLA); }
+  else if(col==="atrasado"){ p.coluna="atrasado"; p.piEm=null; if(!v.simulacaoEm) p.simulacaoEm=agora; if(!v.prazo) p.prazo=v.simulacaoEm?somaUteis(v.simulacaoEm,SLA):hoje(); }
+  else { p.coluna="finalizado"; if(!v.piEm) p.piEm=agora; }
   return p;
 }
 async function salvar(id,patch){
@@ -297,11 +319,42 @@ async function salvar(id,patch){
   try{ await db.doc("cards/"+id).update(patch); }
   catch(e){ cards[id]=antigo; render(); erro(e); }
 }
-async function mover(id,col){
-  const v=cards[id]; if(!v||raia(v)===col) return;
-  const p=patchPara(v,col); p.ordem=Math.max(-1,...Object.values(cards).filter(x=>x.coluna===p.coluna).map(x=>x.ordem??0))+1;
+async function mover(id,col,extra){
+  const v=cards[id]; if(!v) return;
+  const p={...patchPara(v,col),...(extra||{})}; p.ordem=Math.max(-1,...Object.values(cards).filter(x=>x.coluna===p.coluna).map(x=>x.ordem??0))+1;
   await salvar(id,p);
 }
+// diálogo de motivo + novo prazo (todo motivo de demora da PI ajusta a data)
+let prazoAlvo=null;
+function abrirPrazo(id,col){
+  const v=cards[id]; if(!v) return; prazoAlvo={id,col};
+  const p=prazoDe(v);
+  $("p-cli").textContent=v.cliente||"";
+  $("p-atual").textContent=p?`Prazo atual: ${dataBR(p)}${v.prazoOriginal&&v.prazoOriginal!==p?` (original ${dataBR(v.prazoOriginal)})`:""}`:"Sem prazo ainda.";
+  $("p-mot").value=v.motivoAtrasoPI||v.motivoAtraso||"";
+  const sug=somaUteis(hoje(),SLA);
+  $("p-data").value=sug; $("p-data").min=hoje();
+  $("w-data").hidden=col!=="pi";
+  $("p-tit").textContent=col==="pi"?"Motivo e novo prazo da PI":col==="atrasado"?"Mover para Atrasados":"Motivo do atraso da PI";
+  $("p-ok").textContent=col==="pi"?"Salvar e ajustar prazo":"Salvar";
+  $("dlgPrazo").showModal(); setTimeout(()=>$("p-mot").focus(),0);
+}
+$("p-canc").addEventListener("click",()=>{$("dlgPrazo").close();prazoAlvo=null;});
+$("formPrazo").addEventListener("submit",e=>{
+  e.preventDefault(); if(!prazoAlvo) return;
+  const {id,col}=prazoAlvo, v=cards[id]; prazoAlvo=null; $("dlgPrazo").close(); if(!v) return;
+  const motivo=$("p-mot").value.trim(); if(!motivo){st("Informe o motivo.");return;}
+  const extra={motivoAtrasoPI:motivo, motivoAtraso:null};
+  if(col==="pi"){
+    const novo=$("p-data").value||somaUteis(hoje(),SLA), de=prazoDe(v)||hoje();
+    extra.prazo=novo; extra.prazoOriginal=v.prazoOriginal||de;
+    extra.prazoAjustes=[...(v.prazoAjustes||[]),{em:agoraSP(),de,para:novo,motivo}];
+    if(!v.simulacaoEm) extra.simulacaoEm=agoraSP();
+    if(raia(v)==="pi"||raia(v)==="atrasado"){ salvar(id,{coluna:"pi",piEm:null,desde:hoje(),...extra}); return; }
+  }
+  if(col==="finalizado"){ salvar(id,extra); return; }
+  mover(id,col,extra);
+});
 async function remover(id){
   const antigo=cards[id]; delete cards[id]; render();
   if(!db) return;
@@ -319,8 +372,7 @@ document.querySelectorAll(".lane").forEach(l=>{
   l.addEventListener("drop",e=>{
     e.preventDefault(); l.classList.remove("over");
     const id=e.dataTransfer.getData("text/plain"); if(!cards[id]) return;
-    if(col==="atrasado"&&raia(cards[id])!=="atrasado"){st("Atrasados é automático: o projeto entra aqui quando passa de 2 dias úteis sem PI.");return;}
-    mover(id,col);
+    pedirMover(id,col);
   });
 });
 
@@ -370,7 +422,7 @@ setInterval(render,10*60*1000);
     clearTimeout(timer);
     const n={}; snap.docs.forEach(d=>{n[d.id]=d.data();}); cards=n;
     const t=snap.size;
-    st(t?(podeEscrever?`${t} projetos · salvo automaticamente · arraste os blocos ou use os botões`:`${t} projetos · somente leitura`):"Nenhum projeto ainda. Use “+ Adicionar projeto”.");
+    st(t?(podeEscrever?`${t} projetos · salvo automaticamente · arraste os cartões ou use “Mover para…”`:`${t} projetos · somente leitura`):"Nenhum projeto ainda. Use “+ Adicionar projeto”.");
     render();
   }, e=>{ clearTimeout(timer); st("A conexão com o quadro caiu. Recarregue a página."); });
 })();
