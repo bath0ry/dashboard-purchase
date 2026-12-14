@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 13:58",
+ "atualizado": "2026-12-14 08:55",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -172,7 +172,7 @@
    "comercial": "Diego Cardoso",
    "data": "2026-12-09",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "1",
    "qtdFornecedores": "1",
    "operacao": "Conta e Ordem",
@@ -6983,7 +6983,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26569203",
    "fornecedores": [],
-   "nota": "",
+   "nota": "Simulação 'PERIN - PROJETO FECHADO DTA + BENEFICIO' de 10/08 (15.000 rolos, 8.500 preto e 6.500 branco) lida na aba CONVENCIONAL",
    "seg": "Varejo / Atacado",
    "tipo": "—",
    "ganhoFonte": "",
@@ -6993,6 +6993,10 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
+   "valorMercadoriaUSD": 37500,
+   "incoterm": "EXW",
+   "simFile": 7267667,
+   "simTentado": "2026-12-14",
    "naoPreco": []
   },
   {
@@ -7022,7 +7026,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26569153",
    "fornecedores": [],
-   "nota": "",
+   "nota": "só contrato do fornecedor em PDF nos comentários, sem simulação (cliente importa por outro CNPJ, projeto 439301)",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7032,6 +7036,7 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
+   "simTentado": "2026-12-14",
    "naoPreco": []
   },
   {
@@ -7109,7 +7114,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "só PI do fornecedor em PDF nos comentários (PI 26A25DT01)",
    "seg": "Construção / Ferragens",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7119,6 +7124,7 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
+   "simTentado": "2026-12-14",
    "naoPreco": []
   },
   {
