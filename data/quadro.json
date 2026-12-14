@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 08:55",
+ "atualizado": "2026-12-14 13:58",
  "fonte": "cópia do quadro editável no Claude (https://claude.ai/artifact/8WtkfUXKVZeWmiCKxPGx79)",
  "cards": {
   "24966794": {
@@ -81,6 +81,20 @@
    "produto": "Roupa Fitness",
    "px": ""
   },
+  "26103655": {
+   "cliente": "Sorana Comercial e Importadora LTDA (São Paulo)",
+   "coluna": "simulacao",
+   "comercial": "Matheus Benatii",
+   "dataVenda": "2026-12-11",
+   "desde": "2026-12-14",
+   "lead": "445684",
+   "link": "https://project.chinalinktrading.com/app/tasks/26103655",
+   "nota": "",
+   "ordem": 17,
+   "origem": "slack #sourcing-geral",
+   "produto": "Frascos de perfume (catálogos)",
+   "px": "P1"
+  },
   "26311060": {
    "cliente": "Meu Filtro W.s.o. do Amaral Ind.e Com de Purificadores de Agua",
    "coluna": "finalizado",
@@ -108,7 +122,7 @@
    "desde": "2026-11-19",
    "lead": "457605",
    "link": "https://project.chinalinktrading.com/app/tasks/26476393",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Fornecedora recusa o MOQ (cliente pagou 4.000 un a US$ 0,35); sem simulação anexada. Atualização 10/12: sourcing negociando 6 mil unidades para viabilizar todos os tamanhos, aguardando retorno. Atualização 11/12 (16:30): a comercial passou o contato direto da pessoa da Canton Fair e foi criado um grupo para resolver as últimas pendências; simulação final segue sem anexo.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Fornecedora recusa o MOQ (cliente pagou 4.000 un a US$ 0,35); sem simulação anexada. Atualização 10/12: sourcing negociando 6 mil unidades para viabilizar todos os tamanhos, aguardando retorno. Atualização 11/12 (16:30): a comercial passou o contato direto da pessoa da Canton Fair e foi criado um grupo para resolver as últimas pendências; simulação final segue sem anexo. Atualização 14/12 (08:37): fornecedor manteve o MOQ de 6.000 un. por modelo e sugeriu outro modelo (2 tamanhos, cores/tamanhos flexíveis); aguardando a comercial/cliente.",
    "nota": "",
    "ordem": 2,
    "origem": "slack #sourcing-geral",
@@ -368,16 +382,18 @@
   },
   "26898689": {
    "cliente": "Camiseteria Express (MS)",
-   "coluna": "pi",
+   "coluna": "finalizado",
    "comercial": "Matheus Benatti",
    "dataVenda": "2026-12-04",
-   "desde": "2026-12-08",
+   "desde": "2026-12-14",
    "lead": "538841",
    "link": "https://project.chinalinktrading.com/app/tasks/26898689",
-   "motivoAtrasoPI": "Levantado nos comentários da task em 11/12 (confirmar): PI depende da confirmação das cores escolhidas pelo cliente, pedida ao comercial em 09/12 e cobrada de novo em 10/12, sem retorno até agora. Atualização 11/12 (09:54): comercial enviou as cores e quantidades (sereia roxo/rosa/verde, P e M); falta pedir a PI ao fornecedor.",
+   "motivoAtrasoPI": "Levantado nos comentários da task em 11/12 (confirmar): PI depende da confirmação das cores escolhidas pelo cliente, pedida ao comercial em 09/12 e cobrada de novo em 10/12, sem retorno até agora. Atualização 11/12 (09:54): comercial enviou as cores e quantidades (sereia roxo/rosa/verde, P e M); falta pedir a PI ao fornecedor. Atualização 14/12 (09:32): PI recebida, 2 dias úteis após o prazo.",
    "nota": "",
    "ordem": 4,
    "origem": "slack #sourcing-geral",
+   "piArquivo": "Roller skates PI.pdf",
+   "piEm": "2026-12-14 09:32",
    "prazo": "2026-12-10",
    "produto": "Patins infantil (kit de proteção)",
    "px": "P1",
@@ -538,7 +554,7 @@
    "desde": "2026-12-01",
    "lead": "335190",
    "link": "https://project.chinalinktrading.com/app/tasks/26972446",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo. Atualização 11/12 (manhã): fornecedor só passou conta PayPal; sourcing pediu QR de pagamento e aguarda. Atualização 11/12 (09:32): link de pagamento (XTransfer) emitido ao comercial; simulação final segue sem anexo. Atualização 11/12 (16:40): comercial anexou o comprovante de pagamento; simulação final segue sem anexo.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo. Atualização 11/12 (manhã): fornecedor só passou conta PayPal; sourcing pediu QR de pagamento e aguarda. Atualização 11/12 (09:32): link de pagamento (XTransfer) emitido ao comercial; simulação final segue sem anexo. Atualização 11/12 (16:40): comercial anexou o comprovante de pagamento; simulação final segue sem anexo. Atualização 14/12 (09:33): recebimento de USD 51 confirmado e pagamento ao fornecedor solicitado (amostra); simulação final segue sem anexo.",
    "nota": "",
    "ordem": 13,
    "origem": "slack #sourcing-geral",
@@ -643,6 +659,23 @@
    "px": "P1",
    "simArquivo": "SÓ FECHADURA S)) PORTABERTA FECHADURAS LTDA   - (CLT) PLANILHA_CUSTOS_HIBRIDA_SC_2027_CBS_IBS.xlsx",
    "simulacaoEm": "2026-12-08 16:39"
+  },
+  "27029732": {
+   "cliente": "CASA DO FORRO COMERCIO DE PVC LTDA (Nova Iguaçu)",
+   "coluna": "pi",
+   "comercial": "Diogo Rogner",
+   "dataVenda": "2026-12-11",
+   "desde": "2026-12-14",
+   "lead": "554625",
+   "link": "https://project.chinalinktrading.com/app/tasks/27029732",
+   "nota": "Simulação fechada dos painéis anexada pelo comercial em 14/12; PI com o fornecedor Tony (mesmo do P1), coleta pelo Paulo. Cliente quer fechar outro container só de pisos vinílicos (peso em revisão). Correção 14/12: o comercial esclareceu que os painéis fechados são de OUTRO fornecedor (não o Tony), contato via WhatsApp na task.",
+   "ordem": 6,
+   "origem": "slack #sourcing-geral",
+   "prazo": "2026-12-16",
+   "produto": "Painéis WPC / painel acústico / cantoneiras (pisos à parte)",
+   "px": "P2",
+   "simArquivo": "Casa do Forro Comercio de Pvc LTDA - P(CLT) PLANILHA_CUSTOS_HIBRIDA_SC_2027_CBS_IBS - CORRIGIDA.xlsx",
+   "simulacaoEm": "2026-12-14 09:54"
   },
   "g294740": {
    "cliente": "Estúdio Bola (São Paulo)",
