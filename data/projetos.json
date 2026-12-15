@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 13:58",
+ "atualizado": "2026-12-15 08:57",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -252,7 +252,7 @@
    "comercial": "Gustavo Merighi",
    "data": "2026-12-09",
    "mes": "2026-12",
-   "concluida": false,
+   "concluida": true,
    "pedido": "1",
    "qtdFornecedores": "1",
    "operacao": "Direto",
@@ -7274,7 +7274,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26549933",
    "fornecedores": [],
-   "nota": "",
+   "nota": "task sem comentários",
    "seg": "Varejo / Atacado",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7284,7 +7284,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-15"
   },
   {
    "id": 26548753,
@@ -7312,7 +7313,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "task sem comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7322,7 +7323,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-15"
   },
   {
    "id": 26548555,
@@ -7360,7 +7362,11 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "valorMercadoriaUSD": 29977.5,
+   "incoterm": "FOB",
+   "simFile": 7265158,
+   "simTentado": "2026-12-15"
   },
   {
    "id": 26548266,
