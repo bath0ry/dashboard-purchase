@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 13:58",
+ "atualizado": "2026-12-15 08:58",
  "fonte": "cópia do quadro editável no Claude (https://claude.ai/artifact/8WtkfUXKVZeWmiCKxPGx79)",
  "cards": {
   "24966794": {
@@ -83,7 +83,7 @@
   },
   "26103655": {
    "cliente": "Sorana Comercial e Importadora LTDA (São Paulo)",
-   "coluna": "simulacao",
+   "coluna": "pi",
    "comercial": "Matheus Benatii",
    "dataVenda": "2026-12-11",
    "desde": "2026-12-14",
@@ -92,8 +92,11 @@
    "nota": "",
    "ordem": 17,
    "origem": "slack #sourcing-geral",
+   "prazo": "2026-12-16",
    "produto": "Frascos de perfume (catálogos)",
-   "px": "P1"
+   "px": "P1",
+   "simArquivo": "SORANA - (CLT) PLANILHA_CUSTOS_HIBRIDA_SC_2027_CBS_IBS - CORRIGIDA.xlsx",
+   "simulacaoEm": "2026-12-14 15:34"
   },
   "26311060": {
    "cliente": "Meu Filtro W.s.o. do Amaral Ind.e Com de Purificadores de Agua",
@@ -122,7 +125,7 @@
    "desde": "2026-11-19",
    "lead": "457605",
    "link": "https://project.chinalinktrading.com/app/tasks/26476393",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Fornecedora recusa o MOQ (cliente pagou 4.000 un a US$ 0,35); sem simulação anexada. Atualização 10/12: sourcing negociando 6 mil unidades para viabilizar todos os tamanhos, aguardando retorno. Atualização 11/12 (16:30): a comercial passou o contato direto da pessoa da Canton Fair e foi criado um grupo para resolver as últimas pendências; simulação final segue sem anexo. Atualização 14/12 (08:37): fornecedor manteve o MOQ de 6.000 un. por modelo e sugeriu outro modelo (2 tamanhos, cores/tamanhos flexíveis); aguardando a comercial/cliente.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Fornecedora recusa o MOQ (cliente pagou 4.000 un a US$ 0,35); sem simulação anexada. Atualização 10/12: sourcing negociando 6 mil unidades para viabilizar todos os tamanhos, aguardando retorno. Atualização 11/12 (16:30): a comercial passou o contato direto da pessoa da Canton Fair e foi criado um grupo para resolver as últimas pendências; simulação final segue sem anexo. Atualização 14/12 (08:37): fornecedor manteve o MOQ de 6.000 un. por modelo e sugeriu outro modelo (2 tamanhos, cores/tamanhos flexíveis); aguardando a comercial/cliente. Atualização 14/12 (15:02): comercial perguntou ao sourcing se o modelo alternativo tem o mesmo material e preço; simulação final segue sem anexo.",
    "nota": "",
    "ordem": 2,
    "origem": "slack #sourcing-geral",
@@ -137,7 +140,7 @@
    "desde": "2026-11-05",
    "lead": "",
    "link": "https://project.chinalinktrading.com/app/tasks/26566127",
-   "motivoAtrasoPI": "Divergências de preço/modelo com os fornecedores 1 e 3; voltou para o sourcing e o item foi trocado para o fornecedor 1 em 02/12.",
+   "motivoAtrasoPI": "Divergências de preço/modelo com os fornecedores 1 e 3; voltou para o sourcing e o item foi trocado para o fornecedor 1 em 02/12. Atualização 14/12 (14:18): comercial repassou a resposta do cliente sobre os itens pendentes; PI ainda não postada.",
    "motivoEm": "2026-12-09 16:10",
    "nota": "",
    "ordem": 0,
@@ -245,7 +248,7 @@
    "desde": "2026-11-30",
    "lead": "513000",
    "link": "https://project.chinalinktrading.com/app/tasks/26669550",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Única simulação é um link de 14/09; cobrado em 07/12. Atualização 10/12: comercial informou que a cliente fechou o gerenciamento antecipado para aproveitar a BLUEWEEK, sem simulação final ainda; task fechada por enquanto e será reaberta com a simulação.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Única simulação é um link de 14/09; cobrado em 07/12. Atualização 10/12: comercial informou que a cliente fechou o gerenciamento antecipado para aproveitar a BLUEWEEK, sem simulação final ainda; task fechada por enquanto e será reaberta com a simulação. Atualização 14/12 (14:24): comercial informou que o fornecedor fechado é a Zhongshan Dakema Technology (não o usado antes) e passou medidas da máquina; simulação final segue sem anexo.",
    "nota": "",
    "ordem": 7,
    "origem": "slack #sourcing-geral",
