@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18 09:43",
+ "atualizado": "2026-12-18 11:47",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -4331,9 +4331,9 @@
    "qtdFornecedores": "2",
    "operacao": "Direto",
    "comp": "Rhaissa Max",
-   "temGanho": true,
+   "temGanho": false,
    "ganhoTexto": "$13.110",
-   "ganhoInformado": 12310,
+   "ganhoInformado": 0,
    "ganhoPct": null,
    "temOff": false,
    "off": "",
@@ -4344,16 +4344,16 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26798670",
    "simTentado": "2026-11-18",
-   "nota": "30/11: Antonio Rosa repassou US$ 800 do ganho ao cliente (simulação atualizada); 01/12 Sabrina Rocha confirmou ganho de US$ 12.310",
+   "nota": "18/12: ganho de US$ 13.110 (US$ 12.310 após o desconto de US$ 800 ao cliente) retirado a pedido do usuário — a diferença foi erro do fornecedor, não ganho",
    "fornecedores": [],
    "seg": "Fitness / Academia",
    "tipo": "—",
-   "ganhoFonte": "handover do projeto de importação (Importação - P1 - PHISIOFIT)",
+   "ganhoFonte": "correção do usuário em 2026-12-18",
    "ganhoComentario": {
-    "texto": "Segue atualização. Ganho de 12.310,00.",
+    "texto": "Ganho de setembro desconsiderado: após análise, a diferença foi erro do fornecedor, não ganho negociado.",
     "link": "https://project.chinalinktrading.com/app/tasks/26595315",
-    "autor": "Sabrina Rocha",
-    "data": "2026-12-01"
+    "autor": "Purchase (correção do usuário)",
+    "data": "2026-12-18"
    },
    "historicoGanho": [
     {
@@ -4383,22 +4383,20 @@
      "autor": "Sabrina Rocha",
      "texto": "Segue atualização. Ganho de 12.310,00.",
      "link": "https://project.chinalinktrading.com/app/tasks/26595315"
+    },
+    {
+     "data": "2026-12-18",
+     "valor": 0,
+     "autor": "Purchase (correção do usuário)",
+     "texto": "Ganho retirado: a diferença foi erro do fornecedor, não ganho negociado",
+     "link": "https://project.chinalinktrading.com/app/tasks/26798671"
     }
    ],
-   "colchao": {
-    "valor": 800,
-    "motivo": "Desconto cedido ao cliente pelo comercial (Antonio Rosa): US$ 800 do ganho repassados na simulação atualizada",
-    "autor": "Antonio Rosa",
-    "data": "2026-11-30",
-    "texto": "Segue simulação atualizada com uma parte do ganho repassado ao cliente ($800).",
-    "link": "https://project.chinalinktrading.com/app/tasks/26595315"
-   },
-   "ganhoInicial": 13110,
-   "ganho": 12310,
-   "colchaoUSD": 800,
-   "ganhoBruto": 13110,
+   "ganho": 0,
+   "colchaoUSD": 0,
+   "ganhoBruto": 0,
    "fornCliente": false,
-   "status": "ganho",
+   "status": "sem",
    "revisar": false,
    "naoPreco": []
   },
