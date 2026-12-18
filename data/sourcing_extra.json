@@ -1,1 +1,58 @@
-{}
+{
+ "27133934": {
+  "id": 27133934,
+  "link": "https://project.chinalinktrading.com/app/tasks/27133934",
+  "origem": "SOURCING TASK (sem handover)",
+  "task": "TETRALITE (Diogo Rogner)",
+  "cliente": "TETRALITE",
+  "comercial": "Diogo Rogner",
+  "data": "2026-12-18",
+  "mes": "2026-12",
+  "concluida": false,
+  "pedido": "2",
+  "qtdFornecedores": "1",
+  "operacao": "",
+  "comp": "Paulo Cesar Gomes",
+  "temGanho": true,
+  "ganhoTexto": "492.0USD",
+  "ganhoInformado": 492,
+  "ganhoPct": null,
+  "temOff": false,
+  "off": "",
+  "certificacao": "",
+  "chinaMember": "",
+  "beneficio": "",
+  "temSimLink": false,
+  "nInvoices": 0,
+  "fornecedores": [
+   "WUXI DIFFERENT PLASTIC CO.,LTD"
+  ],
+  "nota": "Projeto ainda sem Handover - Delivery. Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "seg": "A classificar",
+  "tipo": "—",
+  "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "ganhoComentario": {
+   "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
+   "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+   "autor": "planilha de ganhos",
+   "data": "2026-12-18"
+  },
+  "historicoGanho": [
+   {
+    "data": "2026-12-18",
+    "valor": 492,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ],
+  "ganho": 492,
+  "ganhoInicial": 492,
+  "colchaoUSD": 0,
+  "ganhoBruto": 492,
+  "fornCliente": false,
+  "status": "ganho",
+  "revisar": false,
+  "naoPreco": []
+ }
+}
