@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18 09:44",
+ "atualizado": "2026-12-18 14:02",
  "fonte": "cópia do quadro editável no Claude (https://claude.ai/artifact/8WtkfUXKVZeWmiCKxPGx79)",
  "cards": {
   "24966794": {
@@ -578,7 +578,7 @@
    "desde": "2026-12-01",
    "lead": "335190",
    "link": "https://project.chinalinktrading.com/app/tasks/26972446",
-   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo. Atualização 11/12 (manhã): fornecedor só passou conta PayPal; sourcing pediu QR de pagamento e aguarda. Atualização 11/12 (09:32): link de pagamento (XTransfer) emitido ao comercial; simulação final segue sem anexo. Atualização 11/12 (16:40): comercial anexou o comprovante de pagamento; simulação final segue sem anexo. Atualização 14/12 (09:33): recebimento de USD 51 confirmado e pagamento ao fornecedor solicitado (amostra); simulação final segue sem anexo. Atualização 15/12 (11:04): comprovante de pagamento da amostra ao fornecedor informado na task; simulação final segue sem anexo. Atualização 16/12 (13:39): sourcing postou a confirmação do fornecedor (amostra); simulação final segue sem anexo. Atualização 17/12 (11:46): fornecedora separou as amostras e vai mandar o código de rastreio; simulação final segue sem anexo.",
+   "motivoAtrasoSim": "Levantado nos comentários da task em 09/12 (confirmar): Projeto ainda em amostra: só PIs de amostra (04/12 e 08/12); simulação só por link (13/11). Atualização 10/12: comercial validou as amostras em 09/12 ('pode pedir'); fornecedor mandou PDF por link em 10/12; simulação final ainda não anexada. Atualização 11/12: em 10/12 à noite o comercial pediu à Iara o link de pagamento; simulação final segue sem anexo. Atualização 11/12 (manhã): fornecedor só passou conta PayPal; sourcing pediu QR de pagamento e aguarda. Atualização 11/12 (09:32): link de pagamento (XTransfer) emitido ao comercial; simulação final segue sem anexo. Atualização 11/12 (16:40): comercial anexou o comprovante de pagamento; simulação final segue sem anexo. Atualização 14/12 (09:33): recebimento de USD 51 confirmado e pagamento ao fornecedor solicitado (amostra); simulação final segue sem anexo. Atualização 15/12 (11:04): comprovante de pagamento da amostra ao fornecedor informado na task; simulação final segue sem anexo. Atualização 16/12 (13:39): sourcing postou a confirmação do fornecedor (amostra); simulação final segue sem anexo. Atualização 17/12 (11:46): fornecedora separou as amostras e vai mandar o código de rastreio; simulação final segue sem anexo. Atualização 18/12 (09:23): sourcing passou ao comercial o código de rastreio da amostra (7461389482); simulação final segue sem anexo.",
    "nota": "",
    "ordem": 13,
    "origem": "slack #sourcing-geral",
@@ -652,7 +652,7 @@
    "desde": "2026-12-17",
    "lead": "552137",
    "link": "https://project.chinalinktrading.com/app/tasks/26992526",
-   "motivoAtrasoPI": "Levantado nos comentários da task em 17/12 (confirmar): Ao anexar a simulação (14/12) o comercial corrigiu o valor fechado (US$ 285,60, bateria de lítio comum em vez de fosfato de lítio); desde 15/12 o sourcing renegocia com o fornecedor e a PI ainda não foi postada.",
+   "motivoAtrasoPI": "Levantado nos comentários da task em 17/12 (confirmar): Ao anexar a simulação (14/12) o comercial corrigiu o valor fechado (US$ 285,60, bateria de lítio comum em vez de fosfato de lítio); desde 15/12 o sourcing renegocia com o fornecedor e a PI ainda não foi postada. Atualização 18/12 (09:51): sourcing chegou ao valor fechado trocando de fornecedor (PL atualizada) e aguarda o cliente definir as cores das scooters (até 5 cores para 110 un.); PI ainda não pedida.",
    "nota": "",
    "ordem": 22,
    "origem": "slack #sourcing-geral",
