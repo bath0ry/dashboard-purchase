@@ -1,8 +1,63 @@
 {
- "atualizado": "2026-12-21 08:58",
+ "atualizado": "2026-12-21 13:57",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
+  {
+   "id": 27153086,
+   "link": "https://project.chinalinktrading.com/app/tasks/27153086",
+   "origem": "Handover - Delivery",
+   "task": "Tetralite Fireproof LTDA (Diogo Rogner)",
+   "cliente": "Tetralite Fireproof LTDA",
+   "comercial": "Diogo Rogner",
+   "data": "2026-12-21",
+   "mes": "2026-12",
+   "concluida": false,
+   "pedido": "1",
+   "qtdFornecedores": "1",
+   "operacao": "Direto",
+   "comp": "Paulo Cesar Gomes",
+   "temGanho": true,
+   "ganhoTexto": "",
+   "ganhoInformado": 492,
+   "ganhoPct": null,
+   "temOff": true,
+   "off": "30%",
+   "certificacao": "",
+   "chinaMember": "",
+   "beneficio": "",
+   "temSimLink": true,
+   "nInvoices": 1,
+   "fornecedores": [],
+   "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+   "seg": "A classificar",
+   "tipo": "—",
+   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+   "ganhoComentario": {
+    "texto": "Ganho (US$) 492,00 na planilha",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-18"
+   },
+   "historicoGanho": [
+    {
+     "data": "2026-12-18",
+     "valor": 492,
+     "autor": "planilha de ganhos",
+     "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
+     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+    }
+   ],
+   "ganho": 492,
+   "ganhoInicial": 492,
+   "colchaoUSD": 0,
+   "ganhoBruto": 492,
+   "fornCliente": false,
+   "status": "ganho",
+   "revisar": false,
+   "simTentado": "2026-12-21",
+   "naoPreco": []
+  },
   {
    "id": 27148693,
    "link": "https://project.chinalinktrading.com/app/tasks/27148693",
@@ -81,62 +136,6 @@
    "status": "sem",
    "revisar": false,
    "simTentado": "2026-12-21",
-   "naoPreco": []
-  },
-  {
-   "id": 27133934,
-   "link": "https://project.chinalinktrading.com/app/tasks/27133934",
-   "origem": "SOURCING TASK (sem handover)",
-   "task": "TETRALITE (Diogo Rogner)",
-   "cliente": "TETRALITE",
-   "comercial": "Diogo Rogner",
-   "data": "2026-12-18",
-   "mes": "2026-12",
-   "concluida": false,
-   "pedido": "2",
-   "qtdFornecedores": "1",
-   "operacao": "",
-   "comp": "Paulo Cesar Gomes",
-   "temGanho": true,
-   "ganhoTexto": "492.0USD",
-   "ganhoInformado": 492,
-   "ganhoPct": null,
-   "temOff": false,
-   "off": "",
-   "certificacao": "",
-   "chinaMember": "",
-   "beneficio": "",
-   "temSimLink": false,
-   "nInvoices": 0,
-   "fornecedores": [
-    "WUXI DIFFERENT PLASTIC CO.,LTD"
-   ],
-   "nota": "Projeto ainda sem Handover - Delivery. Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
-   "seg": "A classificar",
-   "tipo": "—",
-   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
-   "ganhoComentario": {
-    "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
-    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
-    "autor": "planilha de ganhos",
-    "data": "2026-12-18"
-   },
-   "historicoGanho": [
-    {
-     "data": "2026-12-18",
-     "valor": 492,
-     "autor": "planilha de ganhos",
-     "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
-     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
-    }
-   ],
-   "ganho": 492,
-   "ganhoInicial": 492,
-   "colchaoUSD": 0,
-   "ganhoBruto": 492,
-   "fornCliente": false,
-   "status": "ganho",
-   "revisar": false,
    "naoPreco": []
   },
   {
@@ -7857,7 +7856,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "só PI CLT e planilha do fornecedor nos comentários, sem simulação",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7867,7 +7866,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-21"
   },
   {
    "id": 26534176,
@@ -7896,7 +7896,7 @@
    "nInvoices": 1,
    "purchaseTask": "https://project.chinalinktrading.com/app/tasks/26534174",
    "fornecedores": [],
-   "nota": "",
+   "nota": "task sem comentários",
    "seg": "A classificar",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7906,7 +7906,8 @@
    "fornCliente": false,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "simTentado": "2026-12-21"
   },
   {
    "id": 26532618,
@@ -7934,7 +7935,7 @@
    "temSimLink": true,
    "nInvoices": 1,
    "fornecedores": [],
-   "nota": "",
+   "nota": "Simulação 'TEXTIL LTDA - P5 - rifu + zomu atualizada' (27/07) lida na aba CONVENCIONAL",
    "seg": "Têxtil / Vestuário",
    "tipo": "—",
    "ganhoFonte": "",
@@ -7944,7 +7945,11 @@
    "fornCliente": true,
    "status": "sem",
    "revisar": false,
-   "naoPreco": []
+   "naoPreco": [],
+   "valorMercadoriaUSD": 82221.32,
+   "incoterm": "EXW",
+   "simFile": 7259625,
+   "simTentado": "2026-12-21"
   },
   {
    "id": 26529631,

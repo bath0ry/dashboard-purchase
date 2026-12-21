@@ -647,5 +647,26 @@
   ],
   "nota": "Ganho de US$ 1.764 registrado na SOURCING TASK › Purchase/Projeto Fechado (26/11, Paulo Cesar), antes da regra das planilhas; Handover - Delivery aberto em 08/12 (formulário diz Tem ganho? Não — a sourcing task prevalece)",
   "naoPreco": []
+ },
+ "27153086": {
+  "temGanho": true,
+  "ganhoUSD": 492,
+  "ganhoInicialUSD": 492,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-18",
+  "texto": "Ganho (US$) 492,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "historico": [
+   {
+    "data": "2026-12-18",
+    "valor": 492,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · LAMINADO DE TECIDO · WUXI DIFFERENT PLASTIC CO.,LTD",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ],
+  "naoPreco": []
  }
 }
