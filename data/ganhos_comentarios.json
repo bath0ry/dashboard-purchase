@@ -668,5 +668,25 @@
    }
   ],
   "naoPreco": []
+ },
+ "27158251": {
+  "temGanho": true,
+  "ganhoUSD": 200,
+  "ganhoInicialUSD": 200,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-22",
+  "texto": "Ganho (US$) 200,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "historico": [
+   {
+    "data": "2026-12-22",
+    "valor": 200,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · EQUIPAMENTOS ACADEMIA · BRTW",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ]
  }
 }
