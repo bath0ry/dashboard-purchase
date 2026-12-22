@@ -688,5 +688,25 @@
     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
    }
   ]
+ },
+ "27082896": {
+  "temGanho": true,
+  "ganhoUSD": 550,
+  "ganhoInicialUSD": 550,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-08",
+  "texto": "Ganho (US$) 550,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
+  "historico": [
+   {
+    "data": "2026-12-08",
+    "valor": 550,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · EMPILHADEIRAS E MAQUINARIOS · HEBEI HELIN",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ]
  }
 }

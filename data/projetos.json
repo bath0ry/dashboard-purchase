@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22 14:01",
+ "atualizado": "2026-12-22 17:23",
  "desde": "2026-07-01",
  "fonte": "Teamwork · Sales Support › Handover - Delivery + Purchase - Ganho + comentários das tasks",
  "projetos": [
@@ -1532,9 +1532,9 @@
    "qtdFornecedores": "1",
    "operacao": "Direto",
    "comp": "Paulo Cesar Gomes",
-   "temGanho": false,
+   "temGanho": true,
    "ganhoTexto": "",
-   "ganhoInformado": null,
+   "ganhoInformado": 550,
    "ganhoPct": null,
    "temOff": false,
    "off": "",
@@ -1545,17 +1545,33 @@
    "nInvoices": 1,
    "sourcing": "Luiz",
    "simTentado": "2026-12-02",
-   "nota": "sem anexos nos comentários (só orientação: diluir peças de reposição nos preços e verificar FOB)",
+   "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO)",
    "fornecedores": [],
    "seg": "A classificar",
    "tipo": "—",
-   "ganhoFonte": "",
-   "ganho": 0,
-   "colchaoUSD": 0,
-   "ganhoBruto": 0,
+   "ganhoFonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+   "ganho": 550,
+   "colchaoUSD": 0.0,
+   "ganhoBruto": 550.0,
    "fornCliente": false,
-   "status": "sem",
+   "status": "ganho",
    "revisar": false,
+   "ganhoComentario": {
+    "texto": "Ganho (US$) 550,00 na planilha",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+    "autor": "planilha de ganhos",
+    "data": "2026-12-08"
+   },
+   "historicoGanho": [
+    {
+     "data": "2026-12-08",
+     "valor": 550,
+     "autor": "planilha de ganhos",
+     "texto": "Ganho de produto · EMPILHADEIRAS E MAQUINARIOS · HEBEI HELIN",
+     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+    }
+   ],
+   "ganhoInicial": 550,
    "naoPreco": []
   },
   {
