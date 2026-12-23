@@ -708,5 +708,26 @@
     "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
    }
   ]
+ },
+ "27159452": {
+  "temGanho": true,
+  "ganhoUSD": 1353,
+  "ganhoInicialUSD": 1353,
+  "fonte": "planilha de ganhos (Controle_Ganhos_Purchase.xlsx)",
+  "autor": "planilha de ganhos",
+  "data": "2026-12-23",
+  "texto": "Ganho (US$) 1.353,00 na planilha",
+  "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view",
+  "calculo": "Simulação final (Conta e Ordem) US$ 31.814,00 − PI-77108 do fornecedor US$ 30.461,00 = US$ 1.353,00",
+  "nota": "Ganho lido da planilha de ganhos (Ganho de produto; recebido: NÃO) e conferido na simulação × PI. Handover ainda não criado no Sales Support: lançado pela task de Projetos Fechados (Purchase); trocar pelo handover quando sair",
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "valor": 1353,
+    "autor": "planilha de ganhos",
+    "texto": "Ganho de produto · SCOOTER · LINYI KELANSINI",
+    "link": "https://drive.google.com/file/d/1AkxXaV3uffsURQEoKhyLgF8UA7cpj6JN/view"
+   }
+  ]
  }
 }
